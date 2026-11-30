@@ -1,22 +1,22 @@
-generated_at,2026-11-30T15:30:13.414071+02:00,vol_5h_date,2026-11-30,vol_status,OK
+generated_at,2026-11-30T16:00:14.836394+02:00,vol_5h_date,2026-11-30,vol_status,OK
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ,176.23,54.78,121.45,221.705,2026-11-30T13:30:02.212994+00:00,No
-SMMT,Summit Therapeutics Inc.  - Common Stock,NASDAQ,18.09,10.63,7.46,70.17874,2026-11-30T13:30:02.212994+00:00,Yes
-AEHL,Antelope Enterprise Holdings Limited - Class A Ordinary Shares,NASDAQ,19.71,12.9,6.8099995,52.790695,2026-11-30T13:30:02.212994+00:00,No
-CBIO,"Crescent Biopharma, Inc. - Common Stock",NASDAQ,18.59,13.055,5.535,42.39755,2026-11-30T13:30:02.212994+00:00,Yes
-LIND,Lindblad Expeditions Holdings Inc.  - Common Stock,NASDAQ,40.32,32.49,7.829998,24.099716,2026-11-30T13:30:02.212994+00:00,Yes
-ARQQ,Arqit Quantum Inc. - Ordinary Shares,NASDAQ,15.92,13.765,2.1549997,15.655645,2026-11-30T13:30:02.212994+00:00,No
-AAPG,Ascentage Pharma Group International - American Depository Shares,NASDAQ,15.4,13.6,1.7999992,13.235288,2026-11-30T13:30:02.212994+00:00,No
-SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,19.5,17.28,2.2199993,12.8472185,2026-11-30T13:30:02.212994+00:00,Yes
-ACCV,Accelevation Holdings Corp. - Class A ordinary shares,NASDAQ,10.46,9.52,0.9399996,9.873944,2026-11-30T13:30:02.212994+00:00,Yes
-BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,10.3,9.38,0.9200001,9.808103,2026-11-30T13:30:02.212994+00:00,No
-ZBIO,"Zenas BioPharma, Inc. - Common Stock",NASDAQ,25.1,27.61,-2.5100002,-9.09091,2026-11-30T13:30:02.212994+00:00,Yes
-JAGX,"Jaguar Health, Inc. - Common Stock",NASDAQ,11.26,12.25,-0.9899998,-8.081631,2026-11-30T13:30:02.212994+00:00,No
-EGG,Enigmatig Limited Class A Ordinary Shares,NYSE American,11.7,10.84,0.85999966,7.9335766,2026-11-30T13:30:02.212994+00:00,No
-STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,550.0,509.66,40.339996,7.9150796,2026-11-30T13:30:02.212994+00:00,Yes
-MITK,"Mitek Systems, Inc. - Common Stock",NASDAQ,18.17,16.88,1.2900009,7.6421857,2026-11-30T13:30:02.212994+00:00,Yes
-KNTK,Kinetik Holdings Inc. Class A Common Stock,NYSE,55.5,59.76,-4.1539993,-6.9634886,2026-11-30T13:30:02.212994+00:00,Yes
-SNDK,Sandisk Corporation - Common Stock When-Issued,NASDAQ,90.8861,85.36,5.5261,6.473875,2026-11-30T13:30:02.212994+00:00,Yes
-WDC,Western Digital Corporation - Common Stock,NASDAQ,310.4,292.11,18.290009,6.261343,2026-11-30T13:30:02.212994+00:00,Yes
-ANT,"Anthropic, PBC - Class A Common Stock",NASDAQ,97.35,91.88,5.470001,5.953419,2026-11-30T13:30:02.212994+00:00,Yes
-CARL,"Carlsmed, Inc. - Common Stock",NASDAQ,19.87,18.78,1.0900002,5.8040476,2026-11-30T13:30:02.212994+00:00,Yes
+SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ,197.43,54.78,142.65,260.40524,2026-11-30T14:00:01.472995+00:00,No
+SMMT,Summit Therapeutics Inc.  - Common Stock,NASDAQ,17.9,10.63,7.2699995,68.39134,2026-11-30T14:00:01.472995+00:00,Yes
+AEHL,Antelope Enterprise Holdings Limited - Class A Ordinary Shares,NASDAQ,18.51,12.9,5.6100006,43.488377,2026-11-30T14:00:01.472995+00:00,No
+CBIO,"Crescent Biopharma, Inc. - Common Stock",NASDAQ,17.65,13.055,4.5949993,35.197235,2026-11-30T14:00:01.472995+00:00,Yes
+LIND,Lindblad Expeditions Holdings Inc.  - Common Stock,NASDAQ,40.39,32.49,7.8999977,24.315165,2026-11-30T14:00:01.472995+00:00,Yes
+AAPG,Ascentage Pharma Group International - American Depository Shares,NASDAQ,15.4,13.6,1.7999992,13.235288,2026-11-30T14:00:01.472995+00:00,No
+BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,10.3881,9.38,1.0080996,10.74733,2026-11-30T14:00:01.472995+00:00,No
+ACCV,Accelevation Holdings Corp. - Class A ordinary shares,NASDAQ,10.46,9.52,0.9399996,9.873944,2026-11-30T14:00:01.472995+00:00,Yes
+ZBIO,"Zenas BioPharma, Inc. - Common Stock",NASDAQ,25.1,27.61,-2.5100002,-9.09091,2026-11-30T14:00:01.472995+00:00,Yes
+SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,18.75,17.28,1.4699993,8.506941,2026-11-30T14:00:01.472995+00:00,Yes
+EGG,Enigmatig Limited Class A Ordinary Shares,NYSE American,11.7,10.84,0.85999966,7.9335766,2026-11-30T14:00:01.472995+00:00,No
+JAGX,"Jaguar Health, Inc. - Common Stock",NASDAQ,11.2887,12.25,-0.9612999,-7.8473463,2026-11-30T14:00:01.472995+00:00,No
+MITK,"Mitek Systems, Inc. - Common Stock",NASDAQ,18.17,16.88,1.2900009,7.6421857,2026-11-30T14:00:01.472995+00:00,Yes
+KNTK,Kinetik Holdings Inc. Class A Common Stock,NYSE,55.3,59.76,-4.354,-7.2987566,2026-11-30T14:00:01.472995+00:00,Yes
+STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,545.2,509.66,35.54001,6.973278,2026-11-30T14:00:01.472995+00:00,Yes
+LFTO,"Liftoff Mobile, Inc. - Common Stock",NASDAQ,24.6,26.14,-1.539999,-5.8913507,2026-11-30T14:00:01.472995+00:00,Yes
+CARL,"Carlsmed, Inc. - Common Stock",NASDAQ,19.87,18.78,1.0900002,5.8040476,2026-11-30T14:00:01.472995+00:00,Yes
+ARQQ,Arqit Quantum Inc. - Ordinary Shares,NASDAQ,14.5,13.765,0.73499966,5.3396273,2026-11-30T14:00:01.472995+00:00,No
+SNDK,Sandisk Corporation - Common Stock When-Issued,NASDAQ,89.8995,85.36,4.5394974,5.3180614,2026-11-30T14:00:01.472995+00:00,Yes
+WDC,Western Digital Corporation - Common Stock,NASDAQ,307.51,292.11,15.400024,5.271995,2026-11-30T14:00:01.472995+00:00,Yes
