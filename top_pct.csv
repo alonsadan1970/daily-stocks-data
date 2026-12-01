@@ -1,22 +1,22 @@
-generated_at,2026-12-01T11:00:13.240747+02:00,vol_5h_date,2026-11-30,vol_status,STALE
+generated_at,2026-12-01T11:30:11.658451+02:00,vol_5h_date,2026-11-30,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ,193.84,54.78,139.06,253.852,2026-12-01T09:00:01.507726+00:00,No
-RETO,"ReTo Eco-Solutions, Inc. - Class A Shares",NASDAQ,11.85,5.48,6.37,116.241,2026-12-01T09:00:01.507726+00:00,No
-CBIO,"Crescent Biopharma, Inc. - Common Stock",NASDAQ,18.97,13.055,5.915,45.3083,2026-12-01T09:00:01.507726+00:00,Yes
-LIND,Lindblad Expeditions Holdings Inc.  - Common Stock,NASDAQ,40.56,32.49,8.07,24.8384,2026-12-01T09:00:01.507726+00:00,Yes
-SILC,Silicom Ltd - Ordinary Shares,NASDAQ,31.67,26.13,5.54,21.2017,2026-12-01T09:00:01.507726+00:00,Yes
-ARQQ,Arqit Quantum Inc. - Ordinary Shares,NASDAQ,16.34,13.765,2.575,18.7069,2026-12-01T09:00:01.507726+00:00,No
-AAPG,Ascentage Pharma Group International - American Depository Shares,NASDAQ,15.97,13.6,2.37,17.42647,2026-12-01T09:00:01.507726+00:00,No
-RBRK,"Rubrik, Inc. Class A Common Stock",NYSE,98.6015,116.73,-18.268501,-15.631472,2026-12-01T09:00:01.507726+00:00,Yes
-ATEX,Anterix Inc. - Common Stock,NASDAQ,95.98,83.67,12.31,14.7126,2026-12-01T09:00:01.507726+00:00,Yes
-BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,10.73,9.38,1.35,14.3923,2026-12-01T09:00:01.507726+00:00,No
-VSAT,"ViaSat, Inc. - Common Stock",NASDAQ,73.82,64.6,9.22,14.2724,2026-12-01T09:00:01.507726+00:00,Yes
-NN,NextNav Inc. - Common stock,NASDAQ,10.79,9.47,1.32,13.9388,2026-12-01T09:00:01.507726+00:00,Yes
-LSCC,Lattice Semiconductor Corporation - Common Stock,NASDAQ,114.41,103.62,10.79,10.413,2026-12-01T09:00:01.507726+00:00,Yes
-ACCV,Accelevation Holdings Corp. - Class A ordinary shares,NASDAQ,11.54,10.46,1.08,10.325,2026-12-01T09:00:01.507726+00:00,Yes
-LUNR,"Intuitive Machines, Inc. - Class A Common Stock",NASDAQ,10.96,10.0,0.96,9.6,2026-12-01T09:00:01.507726+00:00,Yes
-ZS,"Zscaler, Inc. - Common Stock",NASDAQ,260.46,239.49,20.97,8.7561,2026-12-01T09:00:01.507726+00:00,Yes
-CRWV,"CoreWeave, Inc. - Class A Common Stock",NASDAQ,47.96,44.15,3.81,8.62967,2026-12-01T09:00:01.507726+00:00,Yes
-COHR,Coherent Corp. Common Stock,NYSE,242.64,223.79,18.85,8.42308,2026-12-01T09:00:01.507726+00:00,Yes
-CLS,"Celestica, Inc. Common Stock",NYSE,220.35,203.24,17.11,8.41862,2026-12-01T09:00:01.507726+00:00,Yes
-CORZ,"Core Scientific, Inc. - Common Stock",NASDAQ,12.31,11.36,0.950001,8.36268,2026-12-01T09:00:01.507726+00:00,Yes
+SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ,193.84,54.78,139.06,253.852,2026-12-01T09:30:01.496842+00:00,No
+CBIO,"Crescent Biopharma, Inc. - Common Stock",NASDAQ,18.97,13.055,5.915,45.3083,2026-12-01T09:30:01.496842+00:00,Yes
+LIND,Lindblad Expeditions Holdings Inc.  - Common Stock,NASDAQ,40.56,32.49,8.07,24.8384,2026-12-01T09:30:01.496842+00:00,Yes
+SILC,Silicom Ltd - Ordinary Shares,NASDAQ,31.67,26.13,5.54,21.2017,2026-12-01T09:30:01.496842+00:00,Yes
+RBRK,"Rubrik, Inc. Class A Common Stock",NYSE,93.7,116.73,-23.170006,-19.82545,2026-12-01T09:30:01.496842+00:00,Yes
+AAPG,Ascentage Pharma Group International - American Depository Shares,NASDAQ,15.97,13.6,2.37,17.42647,2026-12-01T09:30:01.496842+00:00,No
+ATEX,Anterix Inc. - Common Stock,NASDAQ,95.98,83.67,12.31,14.7126,2026-12-01T09:30:01.496842+00:00,Yes
+NN,NextNav Inc. - Common stock,NASDAQ,10.79,9.47,1.32,13.9388,2026-12-01T09:30:01.496842+00:00,Yes
+LSCC,Lattice Semiconductor Corporation - Common Stock,NASDAQ,114.41,103.62,10.79,10.413,2026-12-01T09:30:01.496842+00:00,Yes
+ACCV,Accelevation Holdings Corp. - Class A ordinary shares,NASDAQ,11.54,10.46,1.08,10.325,2026-12-01T09:30:01.496842+00:00,Yes
+VICR,Vicor Corporation - Common Stock,NASDAQ,150.0,138.35,11.649994,8.420668,2026-12-01T09:30:01.496842+00:00,Yes
+VPG,"Vishay Precision Group, Inc. Common Stock",NYSE,50.21,46.41,3.8,8.18789,2026-12-01T09:30:01.496842+00:00,Yes
+MSTR,Strategy Inc - Class A Common Stock,NASDAQ,86.0,79.55,6.449997,8.108104,2026-12-01T09:30:01.496842+00:00,Yes
+ASST,"Strive, Inc. - Class A Common Stock",NASDAQ,16.04,14.87,1.170001,7.8681984,2026-12-01T09:30:01.496842+00:00,Yes
+AOSL,Alpha and Omega Semiconductor Limited - Common Shares,NASDAQ,26.91,24.96,1.95,7.8125,2026-12-01T09:30:01.496842+00:00,Yes
+FSLY,"Fastly, Inc. - Class A Common Stock",NASDAQ,17.72,16.53,1.19,7.19902,2026-12-01T09:30:01.496842+00:00,Yes
+TTAN,"ServiceTitan, Inc. - Class A Common Stock",NASDAQ,73.04,78.42,-5.38,-6.86049,2026-12-01T09:30:01.496842+00:00,Yes
+BMNR,"BitMine Immersion Technologies, Inc. Common Stock",NYSE,14.3174,13.46,0.8873997,6.6075926,2026-12-01T09:30:01.496842+00:00,Yes
+HOOD,"Robinhood Markets, Inc. - Class A Common Stock",NASDAQ,73.87,69.31,4.560005,6.579145,2026-12-01T09:30:01.496842+00:00,Yes
+BEAM,Beam Therapeutics Inc. - Common Stock,NASDAQ,25.59,24.04,1.55,6.44758,2026-12-01T09:30:01.496842+00:00,Yes
