@@ -1,22 +1,22 @@
-generated_at,2026-12-05T09:41:19.696079+02:00,vol_5h_date,2026-12-04,vol_status,STALE
+generated_at,2026-12-05T10:11:20.225274+02:00,vol_5h_date,2026-12-04,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,12.46,10.36,2.1,20.2703,2026-12-05T07:41:11.243534+00:00,No
-S,"SentinelOne, Inc. Class A Common Stock",NYSE,31.89,26.58,5.31,19.9774,2026-12-05T07:41:11.243534+00:00,Yes
-CBRS,Cerebras Systems Inc. - Class A Common Stock,NASDAQ,105.36,128.03,-22.67,-17.7068,2026-12-05T07:41:11.243534+00:00,Yes
-UMAC,"Unusual Machines, Inc. Common Stock",NYSE American,11.57,13.86,-2.29,-16.5224,2026-12-05T07:41:11.243534+00:00,Yes
-ASPE,"Aspen Neuroscience, Inc. - Common Stock",NASDAQ,15.02,13.015,2.005,15.4053,2026-12-05T07:41:11.243534+00:00,No
-DOCU,"DocuSign, Inc. - Common Stock",NASDAQ,88.28,76.72,11.56,15.0678,2026-12-05T07:41:11.243534+00:00,Yes
-WULF,TeraWulf Inc. - Common Stock,NASDAQ,11.03,12.9,-1.87,-14.4961,2026-12-05T07:41:11.243534+00:00,Yes
-SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,23.07,26.7,-3.63,-13.5955,2026-12-05T07:41:11.243534+00:00,Yes
-OKLO,Oklo Inc. Class A common stock,NYSE,19.76,22.72,-2.96,-13.0282,2026-12-05T07:41:11.243534+00:00,Yes
-BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ,10.71,12.3,-1.59,-12.9268,2026-12-05T07:41:11.243534+00:00,No
-CRWV,"CoreWeave, Inc. - Class A Common Stock",NASDAQ,47.94,54.62,-6.68,-12.23,2026-12-05T07:41:11.243534+00:00,Yes
-GLXY,Galaxy Digital Inc. - Class A common stock,NASDAQ,10.36,11.78,-1.42,-12.0543,2026-12-05T07:41:11.243534+00:00,Yes
-AEVA,"Aeva Technologies, Inc. - Common Stock",NASDAQ,10.82,12.27,-1.45,-11.8174,2026-12-05T07:41:11.243534+00:00,Yes
-ASST,"Strive, Inc. - Class A Common Stock",NASDAQ,10.345,11.73,-1.385,-11.8073,2026-12-05T07:41:11.243534+00:00,Yes
-NBIS,Nebius Group N.V. - Class A Ordinary Shares,NASDAQ,101.65,114.85,-13.2,-11.4932,2026-12-05T07:41:11.243534+00:00,Yes
-AXTI,AXT Inc - Common Stock,NASDAQ,36.7,41.37,-4.67,-11.2884,2026-12-05T07:41:11.243534+00:00,Yes
-RGTI,"Rigetti Computing, Inc.  - Common stock",NASDAQ,10.675,12.03,-1.355,-11.2635,2026-12-05T07:41:11.243534+00:00,Yes
-IREN,IREN Limited - Ordinary Shares,NASDAQ,14.48,16.3,-1.82,-11.1656,2026-12-05T07:41:11.243534+00:00,Yes
-TTMI,"TTM Technologies, Inc. - Common Stock",NASDAQ,65.43,73.48,-8.05,-10.9554,2026-12-05T07:41:11.243534+00:00,Yes
-CLS,"Celestica, Inc. Common Stock",NYSE,205.1,230.19,-25.09,-10.8997,2026-12-05T07:41:11.243534+00:00,Yes
+BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,12.46,10.36,2.1,20.2703,2026-12-05T08:11:11.260052+00:00,No
+S,"SentinelOne, Inc. Class A Common Stock",NYSE,31.89,26.58,5.31,19.9774,2026-12-05T08:11:11.260052+00:00,Yes
+CBRS,Cerebras Systems Inc. - Class A Common Stock,NASDAQ,105.36,128.03,-22.67,-17.7068,2026-12-05T08:11:11.260052+00:00,Yes
+UMAC,"Unusual Machines, Inc. Common Stock",NYSE American,11.57,13.86,-2.29,-16.5224,2026-12-05T08:11:11.260052+00:00,Yes
+ASPE,"Aspen Neuroscience, Inc. - Common Stock",NASDAQ,15.02,13.015,2.005,15.4053,2026-12-05T08:11:11.260052+00:00,No
+DOCU,"DocuSign, Inc. - Common Stock",NASDAQ,88.28,76.72,11.56,15.0678,2026-12-05T08:11:11.260052+00:00,Yes
+WULF,TeraWulf Inc. - Common Stock,NASDAQ,11.03,12.9,-1.87,-14.4961,2026-12-05T08:11:11.260052+00:00,Yes
+SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,23.07,26.7,-3.63,-13.5955,2026-12-05T08:11:11.260052+00:00,Yes
+OKLO,Oklo Inc. Class A common stock,NYSE,19.76,22.72,-2.96,-13.0282,2026-12-05T08:11:11.260052+00:00,Yes
+BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ,10.71,12.3,-1.59,-12.9268,2026-12-05T08:11:11.260052+00:00,No
+CRWV,"CoreWeave, Inc. - Class A Common Stock",NASDAQ,47.94,54.62,-6.68,-12.23,2026-12-05T08:11:11.260052+00:00,Yes
+GLXY,Galaxy Digital Inc. - Class A common stock,NASDAQ,10.36,11.78,-1.42,-12.0543,2026-12-05T08:11:11.260052+00:00,Yes
+AEVA,"Aeva Technologies, Inc. - Common Stock",NASDAQ,10.82,12.27,-1.45,-11.8174,2026-12-05T08:11:11.260052+00:00,Yes
+ASST,"Strive, Inc. - Class A Common Stock",NASDAQ,10.345,11.73,-1.385,-11.8073,2026-12-05T08:11:11.260052+00:00,Yes
+NBIS,Nebius Group N.V. - Class A Ordinary Shares,NASDAQ,101.65,114.85,-13.2,-11.4932,2026-12-05T08:11:11.260052+00:00,Yes
+AXTI,AXT Inc - Common Stock,NASDAQ,36.7,41.37,-4.67,-11.2884,2026-12-05T08:11:11.260052+00:00,Yes
+RGTI,"Rigetti Computing, Inc.  - Common stock",NASDAQ,10.675,12.03,-1.355,-11.2635,2026-12-05T08:11:11.260052+00:00,Yes
+IREN,IREN Limited - Ordinary Shares,NASDAQ,14.48,16.3,-1.82,-11.1656,2026-12-05T08:11:11.260052+00:00,Yes
+TTMI,"TTM Technologies, Inc. - Common Stock",NASDAQ,65.43,73.48,-8.05,-10.9554,2026-12-05T08:11:11.260052+00:00,Yes
+CLS,"Celestica, Inc. Common Stock",NYSE,205.1,230.19,-25.09,-10.8997,2026-12-05T08:11:11.260052+00:00,Yes
