@@ -1,4 +1,4 @@
-generated_at,2026-12-07T11:30:22.038930+02:00,vol_5h_date,2026-12-04,vol_status,STALE
+generated_at,2026-12-07T12:36:32.531055+02:00,vol_5h_date,2026-12-04,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
 SITM,SiTime Corporation - Common Stock,NASDAQ,141.43652,472.5,-331.06348,-70.066345,2026-12-07T09:30:00.989849+00:00,Yes
 MOD,"Modexus Solutions, Inc. Common Stock",NYSE,220.1,142.59,77.37001,54.207253,2026-12-07T09:30:00.989849+00:00,Yes
