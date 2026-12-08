@@ -1,4 +1,4 @@
-generated_at,2026-12-08T10:46:56.024667+02:00,vol_5h_date,2026-12-04,vol_status,STALE
+generated_at,2026-12-08T10:52:17.713152+02:00,vol_5h_date,2026-12-08,vol_status,OK
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
 NVR,"NVR, Inc. Common Stock",NYSE,5569.08,5667.34,-98.2598,-1.73379,2026-12-08T08:46:26.229951+00:00,Yes
 AZO,"AutoZone, Inc. Common Stock",NYSE,3237.06,3145.99,91.0701,2.8948,2026-12-08T08:46:26.229951+00:00,Yes
@@ -8,15 +8,15 @@ GEV,GE Vernova Inc. Common Stock,NYSE,731.42,785.17,-53.75,-6.84565,2026-12-08T0
 MU,"Micron Technology, Inc. - Common Stock",NASDAQ,678.12,727.08,-48.96,-6.73379,2026-12-08T08:46:26.229951+00:00,Yes
 MOD,"Modexus Solutions, Inc. Common Stock",NYSE,189.06,142.59,46.47,32.5899,2026-12-08T08:46:26.229951+00:00,Yes
 FIX,"Comfort Systems USA, Inc. Common Stock",NYSE,1138.7,1183.17,-44.4701,-3.75855,2026-12-08T08:46:26.229951+00:00,Yes
+TSLA,"Tesla, Inc.  - Common Stock",NASDAQ,368.12,410.65,-42.53,-10.3568,2026-12-08T08:46:26.229951+00:00,Yes
 STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,509.63,543.12,-33.49,-6.16622,2026-12-08T08:46:26.229951+00:00,Yes
 MPWR,"Monolithic Power Systems, Inc. - Common Stock",NASDAQ,1307.28,1339.74,-32.46,-2.42286,2026-12-08T08:46:26.229951+00:00,Yes
 PWR,"Quanta Services, Inc. Common Stock",NYSE,622.69,654.85,-32.16,-4.91104,2026-12-08T08:46:26.229951+00:00,Yes
 LITE,Lumentum Holdings Inc. - Common Stock,NASDAQ,552.29,577.87,-25.58,-4.4266,2026-12-08T08:46:26.229951+00:00,Yes
 META,"Meta Platforms, Inc. - Class A Common Stock",NASDAQ,650.6,625.7,24.9,3.97954,2026-12-08T08:46:26.229951+00:00,Yes
 TDY,Teledyne Technologies Incorporated Common Stock,NYSE,649.61,673.8,-24.19,-3.59009,2026-12-08T08:46:26.229951+00:00,Yes
+ZS,"Zscaler, Inc. - Common Stock",NASDAQ,273.85,296.94,-23.09,-7.77598,2026-12-08T08:46:26.229951+00:00,Yes
 TDG,Transdigm Group Incorporated Common Stock,NYSE,1193.88,1216.82,-22.9399,-1.88524,2026-12-08T08:46:26.229951+00:00,Yes
 CAT,"Caterpillar, Inc. Common Stock",NYSE,563.69,586.44,-22.75,-3.87934,2026-12-08T08:46:26.229951+00:00,Yes
 AMD,"Advanced Micro Devices, Inc. - Common Stock",NASDAQ,428.69,451.14,-22.45,-4.97628,2026-12-08T08:46:26.229951+00:00,Yes
-CRWD,"CrowdStrike Holdings, Inc. - Class A Common Stock",NASDAQ,245.47,267.31,-21.84,-8.17029,2026-12-08T08:46:26.229951+00:00,Yes
-NET,"Cloudflare, Inc. Class A Common Stock",NYSE,362.3,384.01,-21.71,-5.6535,2026-12-08T08:46:26.229951+00:00,Yes
-DELL,Dell Technologies Inc. Class C Common Stock,NYSE,334.14,355.17,-21.03,-5.92111,2026-12-08T08:46:26.229951+00:00,Yes
+UTHR,United Therapeutics Corporation - Common Stock,NASDAQ,543.27,565.24,-21.97,-3.88684,2026-12-08T08:46:26.229951+00:00,Yes

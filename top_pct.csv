@@ -1,4 +1,4 @@
-generated_at,2026-12-08T10:46:56.024667+02:00,vol_5h_date,2026-12-04,vol_status,STALE
+generated_at,2026-12-08T10:52:17.713152+02:00,vol_5h_date,2026-12-08,vol_status,OK
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
 TANH,Tantech Holdings Ltd. - Class A Common Shares,NASDAQ,31.2,48.8,-17.6,-36.0656,2026-12-08T08:46:26.229951+00:00,No
 BKV,BKV Corporation Common Stock,NYSE,11.44,17.81,-6.37,-35.7664,2026-12-08T08:46:26.229951+00:00,Yes
@@ -12,11 +12,11 @@ SCTX,Scribe Therapeutics Inc. - Common Stock,NASDAQ,13.74,16.08,-2.34,-14.5522,2
 BLSH,Bullish Ordinary Shares,NYSE,19.98,17.5,2.48,14.1714,2026-12-08T08:46:26.229951+00:00,Yes
 BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,14.13,12.46,1.67,13.4029,2026-12-08T08:46:26.229951+00:00,No
 ARQQ,Arqit Quantum Inc. - Ordinary Shares,NASDAQ,20.77,23.92,-3.15,-13.1689,2026-12-08T08:46:26.229951+00:00,No
-PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ,36.56,41.88,-5.32,-12.703,2026-12-08T08:46:26.229951+00:00,Yes
+PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ,36.56,41.88,-5.32,-12.703,2026-12-08T08:46:26.229951+00:00,No
 DDS,"Dillard's, Inc. Common Stock",F,504.49,576.36,-71.87,-12.4696,2026-12-08T08:46:26.229951+00:00,Yes
-CRTO,Criteo S.A. - Ordinary Shares,NASDAQ,22.36,19.89,2.47,12.4183,2026-12-08T08:46:26.229951+00:00,Yes
+CRTO,Criteo S.A. - Ordinary Shares,NASDAQ,22.36,19.89,2.47,12.4183,2026-12-08T08:46:26.229951+00:00,No
 MWH,"SOLV Energy, Inc. - Class A common stock",NASDAQ,27.89,31.55,-3.66,-11.6006,2026-12-08T08:46:26.229951+00:00,Yes
+WWB,Windward Bio Group AG - Common shares,NASDAQ,24.58,27.805,-3.225,-11.5986,2026-12-08T08:46:26.229951+00:00,No
 SNDK,Sandisk Corporation - Common Stock When-Issued,NASDAQ,90.83,102.46,-11.63,-11.3508,2026-12-08T08:46:26.229951+00:00,Yes
 KRUS,"Kura Sushi USA, Inc. - Class A Common Stock",NASDAQ,20.75,23.37,-2.62,-11.211,2026-12-08T08:46:26.229951+00:00,Yes
-AEHR,Aehr Test Systems - Common Stock,NASDAQ,45.89,51.43,-5.54,-10.7719,2026-12-08T08:46:26.229951+00:00,Yes
-OESX,"Orion Energy Systems, Inc. - Common Stock",NASDAQ,10.3,11.54,-1.24,-10.7452,2026-12-08T08:46:26.229951+00:00,No
+ZUMZ,Zumiez Inc. - Common Stock,NASDAQ,11.49,12.88,-1.39,-10.7919,2026-12-08T08:46:26.229951+00:00,Yes
