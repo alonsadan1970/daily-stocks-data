@@ -1,22 +1,22 @@
-generated_at,2026-12-08T12:52:20.491031+02:00,vol_5h_date,2026-12-08,vol_status,OK
+generated_at,2026-12-08T13:00:11.391127+02:00,vol_5h_date,2026-12-08,vol_status,OK
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-TANH,Tantech Holdings Ltd. - Class A Common Shares,NASDAQ,31.2,48.8,-17.6,-36.0656,2026-12-08T10:52:10.353340+00:00,No
-COGT,"Cogent Biosciences, Inc. - Common Stock",NASDAQ,26.7,38.47,-11.77,-30.595268,2026-12-08T10:52:10.353340+00:00,Yes
-BKV,BKV Corporation Common Stock,NYSE,13.89,11.44,2.4501,21.417145,2026-12-08T10:52:10.353340+00:00,Yes
-INKT,"MiNK Therapeutics, Inc. - Common Stock",NASDAQ,10.92,9.07,1.8500004,20.396917,2026-12-08T10:52:10.353340+00:00,No
-BLSM,"BlossomHill Therapeutics, Inc. - Common Stock",NASDAQ,11.49,14.38,-2.89,-20.0974,2026-12-08T10:52:10.353340+00:00,No
-USNA,"USANA Health Sciences, Inc. Common Stock",NYSE,18.0,15.15,2.8500004,18.811884,2026-12-08T10:52:10.353340+00:00,Yes
-JLHL,Julong Holding Limited - Class A Ordinary Shares,NASDAQ,11.15,9.42,1.7299995,18.365175,2026-12-08T10:52:10.353340+00:00,No
-BHF,"Brighthouse Financial, Inc. - Common Stock",NASDAQ,35.76,43.78,-8.02,-18.3189,2026-12-08T10:52:10.353340+00:00,Yes
-PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ,36.56,41.88,-5.32,-12.703,2026-12-08T10:52:10.353340+00:00,No
-DDS,"Dillard's, Inc. Common Stock",F,504.49,576.36,-71.87,-12.4696,2026-12-08T10:52:10.353340+00:00,Yes
-CRTO,Criteo S.A. - Ordinary Shares,NASDAQ,22.36,19.89,2.47,12.4183,2026-12-08T10:52:10.353340+00:00,No
-MWH,"SOLV Energy, Inc. - Class A common stock",NASDAQ,27.89,31.55,-3.66,-11.6006,2026-12-08T10:52:10.353340+00:00,Yes
-WWB,Windward Bio Group AG - Common shares,NASDAQ,24.58,27.805,-3.225,-11.5986,2026-12-08T10:52:10.353340+00:00,No
-KRUS,"Kura Sushi USA, Inc. - Class A Common Stock",NASDAQ,20.75,23.37,-2.62,-11.211,2026-12-08T10:52:10.353340+00:00,Yes
-ZUMZ,Zumiez Inc. - Common Stock,NASDAQ,11.49,12.88,-1.39,-10.7919,2026-12-08T10:52:10.353340+00:00,Yes
-OESX,"Orion Energy Systems, Inc. - Common Stock",NASDAQ,10.3,11.54,-1.24,-10.7452,2026-12-08T10:52:10.353340+00:00,No
-SILC,Silicom Ltd - Ordinary Shares,NASDAQ,45.36,40.97,4.39,10.7152,2026-12-08T10:52:10.353340+00:00,Yes
-LIME,"Neutron Holdings, Inc. - Common Stock",NASDAQ,17.75,19.8,-2.05,-10.3535,2026-12-08T10:52:10.353340+00:00,No
-ACCV,Accelevation Holdings Corp. - Class A ordinary shares,NASDAQ,10.14,11.29,-1.15,-10.186,2026-12-08T10:52:10.353340+00:00,Yes
-MMSI,"Merit Medical Systems, Inc. - Common Stock",NASDAQ,91.09,82.78,8.31,10.0387,2026-12-08T10:52:10.353340+00:00,Yes
+TANH,Tantech Holdings Ltd. - Class A Common Shares,NASDAQ,31.2,48.8,-17.6,-36.0656,2026-12-08T11:00:00.993083+00:00,No
+COGT,"Cogent Biosciences, Inc. - Common Stock",NASDAQ,26.7,38.47,-11.77,-30.595268,2026-12-08T11:00:00.993083+00:00,Yes
+INKT,"MiNK Therapeutics, Inc. - Common Stock",NASDAQ,10.92,9.07,1.8500004,20.396917,2026-12-08T11:00:00.993083+00:00,No
+BKV,BKV Corporation Common Stock,NYSE,13.75,11.44,2.3100996,20.193354,2026-12-08T11:00:00.993083+00:00,Yes
+BLSM,"BlossomHill Therapeutics, Inc. - Common Stock",NASDAQ,11.49,14.38,-2.89,-20.0974,2026-12-08T11:00:00.993083+00:00,No
+USNA,"USANA Health Sciences, Inc. Common Stock",NYSE,18.0,15.15,2.8500004,18.811884,2026-12-08T11:00:00.993083+00:00,Yes
+BHF,"Brighthouse Financial, Inc. - Common Stock",NASDAQ,35.76,43.78,-8.02,-18.3189,2026-12-08T11:00:00.993083+00:00,Yes
+JLHL,Julong Holding Limited - Class A Ordinary Shares,NASDAQ,11.0891,9.42,1.6690998,17.718681,2026-12-08T11:00:00.993083+00:00,No
+PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ,36.56,41.88,-5.32,-12.703,2026-12-08T11:00:00.993083+00:00,No
+DDS,"Dillard's, Inc. Common Stock",F,504.49,576.36,-71.87,-12.4696,2026-12-08T11:00:00.993083+00:00,Yes
+CRTO,Criteo S.A. - Ordinary Shares,NASDAQ,22.36,19.89,2.47,12.4183,2026-12-08T11:00:00.993083+00:00,No
+MWH,"SOLV Energy, Inc. - Class A common stock",NASDAQ,27.89,31.55,-3.66,-11.6006,2026-12-08T11:00:00.993083+00:00,Yes
+WWB,Windward Bio Group AG - Common shares,NASDAQ,24.58,27.805,-3.225,-11.5986,2026-12-08T11:00:00.993083+00:00,No
+KRUS,"Kura Sushi USA, Inc. - Class A Common Stock",NASDAQ,20.75,23.37,-2.62,-11.211,2026-12-08T11:00:00.993083+00:00,Yes
+ZUMZ,Zumiez Inc. - Common Stock,NASDAQ,11.49,12.88,-1.39,-10.7919,2026-12-08T11:00:00.993083+00:00,Yes
+OESX,"Orion Energy Systems, Inc. - Common Stock",NASDAQ,10.3,11.54,-1.24,-10.7452,2026-12-08T11:00:00.993083+00:00,No
+SILC,Silicom Ltd - Ordinary Shares,NASDAQ,45.36,40.97,4.39,10.7152,2026-12-08T11:00:00.993083+00:00,Yes
+LIME,"Neutron Holdings, Inc. - Common Stock",NASDAQ,17.75,19.8,-2.05,-10.3535,2026-12-08T11:00:00.993083+00:00,No
+ACCV,Accelevation Holdings Corp. - Class A ordinary shares,NASDAQ,10.14,11.29,-1.15,-10.186,2026-12-08T11:00:00.993083+00:00,Yes
+VVVV,vVARDIS Holding AG Class A Ordinary Shares,NYSE,15.69,17.43,-1.74,-9.98279,2026-12-08T11:00:00.993083+00:00,No
