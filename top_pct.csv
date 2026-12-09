@@ -1,22 +1,22 @@
-generated_at,2026-12-09T11:00:11.756243+02:00,vol_5h_date,2026-12-08,vol_status,STALE
+generated_at,2026-12-09T11:30:11.603782+02:00,vol_5h_date,2026-12-08,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-COGT,"Cogent Biosciences, Inc. - Common Stock",NASDAQ,26.2,38.47,-12.27,-31.895,2026-12-09T09:00:01.570508+00:00,Yes
-SENS,"Senseonics Holdings, Inc. - Common Stock",NASDAQ,12.08,9.5,2.58,27.1579,2026-12-09T09:00:01.570508+00:00,Yes
-CCTG,CCSC Technology International Holdings Limited - Class A Ordinary Shares,NASDAQ,11.94,14.31,-2.37,-16.5619,2026-12-09T09:00:01.570508+00:00,No
-USNA,"USANA Health Sciences, Inc. Common Stock",NYSE,17.23,15.15,2.08,13.7294,2026-12-09T09:00:01.570508+00:00,Yes
-CYTK,"Cytokinetics, Incorporated - Common Stock",NASDAQ,52.24,60.23,-7.99,-13.2658,2026-12-09T09:00:01.570508+00:00,Yes
-BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,12.34,14.13,-1.79,-12.6681,2026-12-09T09:00:01.570508+00:00,No
-APP,Applovin Corporation - Class A Common Stock,NASDAQ,433.38,389.04,44.34,11.3973,2026-12-09T09:00:01.570508+00:00,Yes
-ARQQ,Arqit Quantum Inc. - Ordinary Shares,NASDAQ,18.42,20.77,-2.35,-11.3144,2026-12-09T09:00:01.570508+00:00,No
-SAIL,"SailPoint, Inc. - Common Stock",NASDAQ,26.19,23.57,2.62,11.1158,2026-12-09T09:00:01.570508+00:00,Yes
-RPD,"Rapid7, Inc. - Common Stock",NASDAQ,19.35,17.48,1.87,10.6979,2026-12-09T09:00:01.570508+00:00,Yes
-SMMT,Summit Therapeutics Inc.  - Common Stock,NASDAQ,25.54,28.49,-2.95,-10.3545,2026-12-09T09:00:01.570508+00:00,Yes
-SCTX,Scribe Therapeutics Inc. - Common Stock,NASDAQ,12.325,13.74,-1.415,-10.2984,2026-12-09T09:00:01.570508+00:00,No
-FTNT,"Fortinet, Inc. - Common Stock",NASDAQ,184.555,168.39,16.165,9.59974,2026-12-09T09:00:01.570508+00:00,Yes
-FSLY,"Fastly, Inc. - Class A Common Stock",NASDAQ,20.67,18.91,1.76,9.30725,2026-12-09T09:00:01.570508+00:00,Yes
-BB,BlackBerry Limited Common Stock,NYSE,11.12,10.24,0.88,8.59375,2026-12-09T09:00:01.570508+00:00,Yes
-CMCSA,Comcast Corporation - Class A Common Stock,NASDAQ,27.31,25.16,2.15,8.54531,2026-12-09T09:00:01.570508+00:00,Yes
-RBRK,"Rubrik, Inc. Class A Common Stock",NYSE,119.79,110.47,9.32,8.43668,2026-12-09T09:00:01.570508+00:00,Yes
-MOD,"Modexus Solutions, Inc. Common Stock",NYSE,204.57,189.06,15.51,8.20375,2026-12-09T09:00:01.570508+00:00,Yes
-TTD,"The Trade Desk, Inc. - Class A Common Stock",NASDAQ,15.35,14.19,1.16,8.17478,2026-12-09T09:00:01.570508+00:00,Yes
-DDOG,"Datadog, Inc. - Class A Common Stock",NASDAQ,188.88,174.64,14.24,8.15392,2026-12-09T09:00:01.570508+00:00,Yes
+MOD,"Modexus Solutions, Inc. Common Stock",NYSE,252.5,204.57,47.906998,23.415756,2026-12-09T09:30:01.523617+00:00,Yes
+CCTG,CCSC Technology International Holdings Limited - Class A Ordinary Shares,NASDAQ,11.94,14.31,-2.37,-16.5619,2026-12-09T09:30:01.523617+00:00,No
+AVAV,"AeroVironment, Inc. - Common Stock",NASDAQ,121.3,104.64,16.660004,15.921257,2026-12-09T09:30:01.523617+00:00,Yes
+USNA,"USANA Health Sciences, Inc. Common Stock",NYSE,17.23,15.15,2.08,13.7294,2026-12-09T09:30:01.523617+00:00,Yes
+CYTK,"Cytokinetics, Incorporated - Common Stock",NASDAQ,52.24,60.23,-7.99,-13.2658,2026-12-09T09:30:01.523617+00:00,Yes
+RPD,"Rapid7, Inc. - Common Stock",NASDAQ,19.35,17.48,1.87,10.6979,2026-12-09T09:30:01.523617+00:00,Yes
+SMMT,Summit Therapeutics Inc.  - Common Stock,NASDAQ,25.54,28.49,-2.95,-10.3545,2026-12-09T09:30:01.523617+00:00,Yes
+SCTX,Scribe Therapeutics Inc. - Common Stock,NASDAQ,12.325,13.74,-1.415,-10.2984,2026-12-09T09:30:01.523617+00:00,No
+FSLY,"Fastly, Inc. - Class A Common Stock",NASDAQ,20.67,18.91,1.76,9.30725,2026-12-09T09:30:01.523617+00:00,Yes
+LULU,lululemon athletica inc. - Common Stock,NASDAQ,87.7,96.12,-8.420006,-8.75989,2026-12-09T09:30:01.523617+00:00,Yes
+DDOG,"Datadog, Inc. - Class A Common Stock",NASDAQ,188.88,174.64,14.24,8.15392,2026-12-09T09:30:01.523617+00:00,Yes
+KARD,"Kardigan, Inc. - Common Stock",NASDAQ,12.51,13.59,-1.08,-7.94702,2026-12-09T09:30:01.523617+00:00,Yes
+SNPS,"Synopsys, Inc. - Common Stock",NASDAQ,453.0,419.81,33.190002,7.905958,2026-12-09T09:30:01.523617+00:00,Yes
+LIME,"Neutron Holdings, Inc. - Common Stock",NASDAQ,16.41,17.75,-1.34,-7.5493,2026-12-09T09:30:01.523617+00:00,No
+NKTR,Nektar Therapeutics - Common Stock,NASDAQ,28.92,31.26,-2.34,-7.48561,2026-12-09T09:30:01.523617+00:00,Yes
+RLAY,"Relay Therapeutics, Inc. - Common Stock",NASDAQ,17.835,19.24,-1.405,-7.3025,2026-12-09T09:30:01.523617+00:00,Yes
+HPE,Hewlett Packard Enterprise Company Common Stock,NYSE,47.18,43.97,3.21,7.30043,2026-12-09T09:30:01.523617+00:00,Yes
+THO,"Thor Industries, Inc. Common Stock",NYSE,68.08,73.34,-5.25999,-7.17207,2026-12-09T09:30:01.523617+00:00,Yes
+OKTA,"Okta, Inc. - Class A Common Stock",NASDAQ,223.47,208.74,14.73,7.05662,2026-12-09T09:30:01.523617+00:00,Yes
+REPL,"Replimune Group, Inc. - Common Stock",NASDAQ,25.08,26.9,-1.82,-6.7658,2026-12-09T09:30:01.523617+00:00,Yes
