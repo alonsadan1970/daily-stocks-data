@@ -1,22 +1,22 @@
-generated_at,2026-12-10T11:00:10.956791+02:00,vol_5h_date,2026-12-09,vol_status,STALE
+generated_at,2026-12-10T11:30:10.821201+02:00,vol_5h_date,2026-12-09,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-MBX,"MBX Biosciences, Inc. - Common Stock",NASDAQ,80.38,48.99,31.39,64.0743,2026-12-10T09:00:00.910180+00:00,Yes
-TANH,Tantech Holdings Ltd. - Class A Common Shares,NASDAQ,26.64,17.5,9.14,52.2286,2026-12-10T09:00:00.910180+00:00,No
-BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,16.96,12.34,4.62,37.4392,2026-12-10T09:00:00.910180+00:00,No
-AVAV,"AeroVironment, Inc. - Common Stock",NASDAQ,140.05,104.64,35.41,33.8398,2026-12-10T09:00:00.910180+00:00,Yes
-CHWY,"Chewy, Inc. Class A Common Stock",NYSE,26.38,20.57,5.81,28.245,2026-12-10T09:00:00.910180+00:00,Yes
-JILL,"J. Jill, Inc. Common Stock",NYSE,13.46,17.99,-4.53,-25.1807,2026-12-10T09:00:00.910180+00:00,Yes
-PLAB,"Photronics, Inc. - Common Stock",NASDAQ,19.5,25.3,-5.8,-22.9249,2026-12-10T09:00:00.910180+00:00,Yes
-MOD,"Modexus Solutions, Inc. Common Stock",NYSE,251.0,204.57,46.43,22.6964,2026-12-10T09:00:00.910180+00:00,Yes
-DNTH,"Dianthus Therapeutics, Inc. - Common Stock",NASDAQ,98.09,81.09,17.0,20.9644,2026-12-10T09:00:00.910180+00:00,Yes
-NAVN,"Navan, Inc. - Class A Common Stock",NASDAQ,33.84,28.75,5.09,17.7043,2026-12-10T09:00:00.910180+00:00,Yes
-NRIX,"Nurix Therapeutics, Inc. - Common stock",NASDAQ,16.26,14.26,2.0,14.0252,2026-12-10T09:00:00.910180+00:00,Yes
-VKTX,"Viking Therapeutics, Inc. - Common Stock",NASDAQ,34.95,30.91,4.04,13.0702,2026-12-10T09:00:00.910180+00:00,Yes
-RPD,"Rapid7, Inc. - Common Stock",NASDAQ,16.85,19.35,-2.5,-12.9199,2026-12-10T09:00:00.910180+00:00,Yes
-FRVO,Fervo Energy Company - Class A common stock,NASDAQ,12.83,11.42,1.41,12.3468,2026-12-10T09:00:00.910180+00:00,Yes
-SENS,"Senseonics Holdings, Inc. - Common Stock",NASDAQ,10.83,12.08,-1.25,-10.3477,2026-12-10T09:00:00.910180+00:00,Yes
-CBRS,Cerebras Systems Inc. - Class A Common Stock,NASDAQ,106.02,96.19,9.82999,10.2194,2026-12-10T09:00:00.910180+00:00,Yes
-RIOT,"Riot Platforms, Inc. - Common Stock",NASDAQ,18.88,17.15,1.73,10.0875,2026-12-10T09:00:00.910180+00:00,Yes
-ORA,"Ormat Technologies, Inc. Common Stock",NYSE,81.85,90.61,-8.76,-9.66781,2026-12-10T09:00:00.910180+00:00,Yes
-BNED,"Barnes & Noble Education, Inc Common Stock",NYSE,14.83,13.53,1.3,9.60828,2026-12-10T09:00:00.910180+00:00,Yes
-PL,Planet Labs PBC Class A Common Stock,NYSE,11.82,10.8,1.02,9.44444,2026-12-10T09:00:00.910180+00:00,Yes
+MBX,"MBX Biosciences, Inc. - Common Stock",NASDAQ,80.38,48.99,31.39,64.0743,2026-12-10T09:30:01.121492+00:00,Yes
+TANH,Tantech Holdings Ltd. - Class A Common Shares,NASDAQ,26.64,17.5,9.14,52.2286,2026-12-10T09:30:01.121492+00:00,No
+AVAV,"AeroVironment, Inc. - Common Stock",NASDAQ,140.05,104.64,35.41,33.8398,2026-12-10T09:30:01.121492+00:00,Yes
+JILL,"J. Jill, Inc. Common Stock",NYSE,13.46,17.99,-4.53,-25.1807,2026-12-10T09:30:01.121492+00:00,Yes
+DNTH,"Dianthus Therapeutics, Inc. - Common Stock",NASDAQ,98.09,81.09,17.0,20.9644,2026-12-10T09:30:01.121492+00:00,Yes
+NAVN,"Navan, Inc. - Class A Common Stock",NASDAQ,33.84,28.75,5.09,17.7043,2026-12-10T09:30:01.121492+00:00,Yes
+NRIX,"Nurix Therapeutics, Inc. - Common stock",NASDAQ,16.26,14.26,2.0,14.0252,2026-12-10T09:30:01.121492+00:00,Yes
+VKTX,"Viking Therapeutics, Inc. - Common Stock",NASDAQ,34.95,30.91,4.04,13.0702,2026-12-10T09:30:01.121492+00:00,Yes
+RPD,"Rapid7, Inc. - Common Stock",NASDAQ,16.85,19.35,-2.5,-12.9199,2026-12-10T09:30:01.121492+00:00,Yes
+FRVO,Fervo Energy Company - Class A common stock,NASDAQ,12.83,11.42,1.41,12.3468,2026-12-10T09:30:01.121492+00:00,Yes
+SENS,"Senseonics Holdings, Inc. - Common Stock",NASDAQ,10.83,12.08,-1.25,-10.3477,2026-12-10T09:30:01.121492+00:00,Yes
+RIOT,"Riot Platforms, Inc. - Common Stock",NASDAQ,18.88,17.15,1.73,10.0875,2026-12-10T09:30:01.121492+00:00,Yes
+ORA,"Ormat Technologies, Inc. Common Stock",NYSE,81.85,90.61,-8.76,-9.66781,2026-12-10T09:30:01.121492+00:00,Yes
+BNED,"Barnes & Noble Education, Inc Common Stock",NYSE,14.83,13.53,1.3,9.60828,2026-12-10T09:30:01.121492+00:00,Yes
+HUT,Hut 8 Corp. - Common Stock,NASDAQ,62.49,57.31,5.18,9.03856,2026-12-10T09:30:01.121492+00:00,Yes
+SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,23.95,21.97,1.98,9.0123,2026-12-10T09:30:01.121492+00:00,Yes
+GLXY,Galaxy Digital Inc. - Class A common stock,NASDAQ,10.79,9.9,0.89,8.9899,2026-12-10T09:30:01.121492+00:00,Yes
+SNPS,"Synopsys, Inc. - Common Stock",NASDAQ,457.33,419.81,37.52,8.93737,2026-12-10T09:30:01.121492+00:00,Yes
+SAIL,"SailPoint, Inc. - Common Stock",NASDAQ,23.94,26.19,-2.25,-8.59106,2026-12-10T09:30:01.121492+00:00,Yes
+RBRK,"Rubrik, Inc. Class A Common Stock",NYSE,109.57,119.79,-10.22,-8.5316,2026-12-10T09:30:01.121492+00:00,Yes
