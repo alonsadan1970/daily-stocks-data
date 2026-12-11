@@ -1,22 +1,22 @@
-generated_at,2026-12-11T11:30:10.186892+02:00,vol_5h_date,2026-12-10,vol_status,STALE
+generated_at,2026-12-11T12:00:11.646129+02:00,vol_5h_date,2026-12-10,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-FEIM,"Frequency Electronics, Inc. - Common Stock",NASDAQ,78.63,60.74,17.89,29.4534,2026-12-11T09:30:00.892522+00:00,Yes
-PL,Planet Labs PBC Class A Common Stock,NYSE,10.31,12.36,-2.0899992,-16.854834,2026-12-11T09:30:00.892522+00:00,Yes
-GLUE,"Monte Rosa Therapeutics, Inc. - Common Stock",NASDAQ,11.11,9.66,1.45,15.0104,2026-12-11T09:30:00.892522+00:00,Yes
-GME,GameStop Corporation Common Stock,NYSE,21.65,25.23,-3.5699997,-14.155432,2026-12-11T09:30:00.892522+00:00,Yes
-BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ,10.69,12.3,-1.61,-13.0894,2026-12-11T09:30:00.892522+00:00,No
-PPTA,Perpetua Resources Corp. - Common Shares,NASDAQ,16.575,18.52,-1.945,-10.5022,2026-12-11T09:30:00.892522+00:00,Yes
-LTGO,"Latigo Biotherapeutics, Inc. - Common Stock",NASDAQ,10.5,11.7,-1.2,-10.2564,2026-12-11T09:30:00.892522+00:00,Yes
-SYM,Symbotic Inc. - Class A Common Stock,NASDAQ,31.97,35.59,-3.62,-10.1714,2026-12-11T09:30:00.892522+00:00,Yes
-JACK,Jack In The Box Inc. - Common Stock,NASDAQ,13.57,12.33,1.24,10.0568,2026-12-11T09:30:00.892522+00:00,Yes
-WHR,Whirlpool Corporation Common Stock,NYSE,20.49,22.67,-2.18,-9.61623,2026-12-11T09:30:00.892522+00:00,Yes
-TWST,Twist Bioscience Corporation - Common Stock,NASDAQ,100.65,110.51,-9.86,-8.92227,2026-12-11T09:30:00.892522+00:00,Yes
-AMSC,American Superconductor Corporation - Common Stock,NASDAQ,23.35,25.41,-2.06,-8.10704,2026-12-11T09:30:00.892522+00:00,Yes
-FRVO,Fervo Energy Company - Class A common stock,NASDAQ,11.82,12.83,-1.01,-7.87218,2026-12-11T09:30:00.892522+00:00,Yes
-COMP,"Compass, Inc. Class A Common Stock",NYSE,10.45,11.33,-0.88,-7.76699,2026-12-11T09:30:00.892522+00:00,Yes
-TOST,"Toast, Inc. Class A Common Stock",NYSE,32.41,35.09,-2.68,-7.6375,2026-12-11T09:30:00.892522+00:00,Yes
-ELE,Elemental Royalty Corporation - Common Stock,NASDAQ,13.83,14.95,-1.12,-7.49164,2026-12-11T09:30:00.892522+00:00,No
-DELL,Dell Technologies Inc. Class C Common Stock,NYSE,305.2,329.99,-24.539978,-7.4422207,2026-12-11T09:30:00.892522+00:00,Yes
-VICR,Vicor Corporation - Common Stock,NASDAQ,122.94,132.81,-9.87,-7.43167,2026-12-11T09:30:00.892522+00:00,Yes
-BETA,"Beta Technologies, Inc. Class A Common Stock",NYSE,16.78,18.09,-1.31,-7.24157,2026-12-11T09:30:00.892522+00:00,Yes
-CENX,Century Aluminum Company - Common Stock,NASDAQ,28.13,30.27,-2.14,-7.06971,2026-12-11T09:30:00.892522+00:00,Yes
+FEIM,"Frequency Electronics, Inc. - Common Stock",NASDAQ,78.63,60.74,17.89,29.4534,2026-12-11T10:00:00.881391+00:00,Yes
+PL,Planet Labs PBC Class A Common Stock,NYSE,10.4,12.36,-2.0,-16.129032,2026-12-11T10:00:00.881391+00:00,Yes
+GLUE,"Monte Rosa Therapeutics, Inc. - Common Stock",NASDAQ,11.11,9.66,1.45,15.0104,2026-12-11T10:00:00.881391+00:00,Yes
+GME,GameStop Corporation Common Stock,NYSE,21.69,25.23,-3.5299988,-13.996823,2026-12-11T10:00:00.881391+00:00,Yes
+BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ,10.69,12.3,-1.61,-13.0894,2026-12-11T10:00:00.881391+00:00,No
+PPTA,Perpetua Resources Corp. - Common Shares,NASDAQ,16.575,18.52,-1.945,-10.5022,2026-12-11T10:00:00.881391+00:00,Yes
+LTGO,"Latigo Biotherapeutics, Inc. - Common Stock",NASDAQ,10.5,11.7,-1.2,-10.2564,2026-12-11T10:00:00.881391+00:00,Yes
+SYM,Symbotic Inc. - Class A Common Stock,NASDAQ,31.97,35.59,-3.62,-10.1714,2026-12-11T10:00:00.881391+00:00,Yes
+JACK,Jack In The Box Inc. - Common Stock,NASDAQ,13.57,12.33,1.24,10.0568,2026-12-11T10:00:00.881391+00:00,Yes
+AMSC,American Superconductor Corporation - Common Stock,NASDAQ,23.35,25.41,-2.06,-8.10704,2026-12-11T10:00:00.881391+00:00,Yes
+FRVO,Fervo Energy Company - Class A common stock,NASDAQ,11.82,12.83,-1.01,-7.87218,2026-12-11T10:00:00.881391+00:00,Yes
+COMP,"Compass, Inc. Class A Common Stock",NYSE,10.45,11.33,-0.88,-7.76699,2026-12-11T10:00:00.881391+00:00,Yes
+ELE,Elemental Royalty Corporation - Common Stock,NASDAQ,13.83,14.95,-1.12,-7.49164,2026-12-11T10:00:00.881391+00:00,No
+VICR,Vicor Corporation - Common Stock,NASDAQ,122.94,132.81,-9.87,-7.43167,2026-12-11T10:00:00.881391+00:00,Yes
+BETA,"Beta Technologies, Inc. Class A Common Stock",NYSE,16.78,18.09,-1.31,-7.24157,2026-12-11T10:00:00.881391+00:00,Yes
+CENX,Century Aluminum Company - Common Stock,NASDAQ,28.13,30.27,-2.14,-7.06971,2026-12-11T10:00:00.881391+00:00,Yes
+NAVN,"Navan, Inc. - Class A Common Stock",NASDAQ,31.49,33.84,-2.35,-6.94445,2026-12-11T10:00:00.881391+00:00,Yes
+TPB,"Turning Point Brands, Inc. Common Stock",NYSE,51.0,54.74,-3.74,-6.8323,2026-12-11T10:00:00.881391+00:00,Yes
+FORM,"FormFactor, Inc. - Common Stock",NASDAQ,72.8,78.0,-5.2,-6.66666,2026-12-11T10:00:00.881391+00:00,Yes
+ESI,Element Solutions Inc. Common Stock,NYSE,29.64,31.71,-2.07,-6.52791,2026-12-11T10:00:00.881391+00:00,Yes
