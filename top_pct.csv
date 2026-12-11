@@ -1,22 +1,22 @@
-generated_at,2026-12-11T12:30:11.113956+02:00,vol_5h_date,2026-12-10,vol_status,STALE
+generated_at,2026-12-11T13:00:11.376594+02:00,vol_5h_date,2026-12-10,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-GLUE,"Monte Rosa Therapeutics, Inc. - Common Stock",NASDAQ,11.11,9.66,1.45,15.0104,2026-12-11T10:30:00.862792+00:00,Yes
-BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ,10.69,12.3,-1.61,-13.0894,2026-12-11T10:30:00.862792+00:00,No
-GME,GameStop Corporation Common Stock,NYSE,21.96,25.23,-3.2600002,-12.92625,2026-12-11T10:30:00.862792+00:00,Yes
-PL,Planet Labs PBC Class A Common Stock,NYSE,10.83,12.36,-1.5699997,-12.661288,2026-12-11T10:30:00.862792+00:00,Yes
-PPTA,Perpetua Resources Corp. - Common Shares,NASDAQ,16.575,18.52,-1.945,-10.5022,2026-12-11T10:30:00.862792+00:00,Yes
-LTGO,"Latigo Biotherapeutics, Inc. - Common Stock",NASDAQ,10.5,11.7,-1.2,-10.2564,2026-12-11T10:30:00.862792+00:00,Yes
-JACK,Jack In The Box Inc. - Common Stock,NASDAQ,13.57,12.33,1.24,10.0568,2026-12-11T10:30:00.862792+00:00,Yes
-AMSC,American Superconductor Corporation - Common Stock,NASDAQ,23.35,25.41,-2.06,-8.10704,2026-12-11T10:30:00.862792+00:00,Yes
-FRVO,Fervo Energy Company - Class A common stock,NASDAQ,11.82,12.83,-1.01,-7.87218,2026-12-11T10:30:00.862792+00:00,Yes
-COMP,"Compass, Inc. Class A Common Stock",NYSE,10.45,11.33,-0.88,-7.76699,2026-12-11T10:30:00.862792+00:00,Yes
-ELE,Elemental Royalty Corporation - Common Stock,NASDAQ,13.83,14.95,-1.12,-7.49164,2026-12-11T10:30:00.862792+00:00,No
-BETA,"Beta Technologies, Inc. Class A Common Stock",NYSE,16.78,18.09,-1.31,-7.24157,2026-12-11T10:30:00.862792+00:00,Yes
-CENX,Century Aluminum Company - Common Stock,NASDAQ,28.13,30.27,-2.14,-7.06971,2026-12-11T10:30:00.862792+00:00,Yes
-TPB,"Turning Point Brands, Inc. Common Stock",NYSE,51.0,54.74,-3.74,-6.8323,2026-12-11T10:30:00.862792+00:00,Yes
-FORM,"FormFactor, Inc. - Common Stock",NASDAQ,72.8,78.0,-5.2,-6.66666,2026-12-11T10:30:00.862792+00:00,Yes
-ESI,Element Solutions Inc. Common Stock,NYSE,29.64,31.71,-2.07,-6.52791,2026-12-11T10:30:00.862792+00:00,Yes
-LMND,"Lemonade, Inc. Common Stock",NYSE,34.78,37.18,-2.4,-6.45509,2026-12-11T10:30:00.862792+00:00,Yes
-WS,"Worthington Steel, Inc. Common Shares",NYSE,34.44,36.72,-2.28,-6.20916,2026-12-11T10:30:00.862792+00:00,Yes
-ACMR,"ACM Research, Inc. - Class A Common Stock",NASDAQ,37.81,40.28,-2.47,-6.13207,2026-12-11T10:30:00.862792+00:00,Yes
-BHVN,Biohaven Ltd. Common Shares,NYSE,13.83,14.72,-0.89,-6.0462,2026-12-11T10:30:00.862792+00:00,Yes
+PL,Planet Labs PBC Class A Common Stock,NYSE,10.7352,12.36,-1.6647997,-13.425804,2026-12-11T11:00:01.171697+00:00,Yes
+BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ,10.69,12.3,-1.61,-13.0894,2026-12-11T11:00:01.171697+00:00,No
+GME,GameStop Corporation Common Stock,NYSE,21.98,25.23,-3.2399998,-12.846946,2026-12-11T11:00:01.171697+00:00,Yes
+PPTA,Perpetua Resources Corp. - Common Shares,NASDAQ,16.575,18.52,-1.945,-10.5022,2026-12-11T11:00:01.171697+00:00,Yes
+LTGO,"Latigo Biotherapeutics, Inc. - Common Stock",NASDAQ,10.5,11.7,-1.2,-10.2564,2026-12-11T11:00:01.171697+00:00,Yes
+JACK,Jack In The Box Inc. - Common Stock,NASDAQ,13.57,12.33,1.24,10.0568,2026-12-11T11:00:01.171697+00:00,Yes
+AMSC,American Superconductor Corporation - Common Stock,NASDAQ,23.35,25.41,-2.06,-8.10704,2026-12-11T11:00:01.171697+00:00,Yes
+FRVO,Fervo Energy Company - Class A common stock,NASDAQ,11.82,12.83,-1.01,-7.87218,2026-12-11T11:00:01.171697+00:00,Yes
+COMP,"Compass, Inc. Class A Common Stock",NYSE,10.45,11.33,-0.88,-7.76699,2026-12-11T11:00:01.171697+00:00,Yes
+ELE,Elemental Royalty Corporation - Common Stock,NASDAQ,13.83,14.95,-1.12,-7.49164,2026-12-11T11:00:01.171697+00:00,No
+BETA,"Beta Technologies, Inc. Class A Common Stock",NYSE,16.78,18.09,-1.31,-7.24157,2026-12-11T11:00:01.171697+00:00,Yes
+CENX,Century Aluminum Company - Common Stock,NASDAQ,28.13,30.27,-2.14,-7.06971,2026-12-11T11:00:01.171697+00:00,Yes
+TPB,"Turning Point Brands, Inc. Common Stock",NYSE,51.0,54.74,-3.74,-6.8323,2026-12-11T11:00:01.171697+00:00,Yes
+WS,"Worthington Steel, Inc. Common Shares",NYSE,34.44,36.72,-2.28,-6.20916,2026-12-11T11:00:01.171697+00:00,Yes
+ACMR,"ACM Research, Inc. - Class A Common Stock",NASDAQ,37.81,40.28,-2.47,-6.13207,2026-12-11T11:00:01.171697+00:00,Yes
+OXM,"Oxford Industries, Inc. Common Stock",NYSE,22.99,21.74,1.25,5.74977,2026-12-11T11:00:01.171697+00:00,Yes
+CHWY,"Chewy, Inc. Class A Common Stock",NYSE,24.36,25.78,-1.4249992,-5.526466,2026-12-11T11:00:01.171697+00:00,Yes
+NAMS,NewAmsterdam Pharma Company N.V. - Ordinary Shares,NASDAQ,22.68,24.0,-1.32,-5.5,2026-12-11T11:00:01.171697+00:00,Yes
+FISV,"Fiserv, Inc. - Common Stock",NASDAQ,48.78,51.58,-2.8,-5.42847,2026-12-11T11:00:01.171697+00:00,Yes
+FNV,Franco-Nevada Corporation,NYSE,257.22,271.67,-14.45,-5.31896,2026-12-11T11:00:01.171697+00:00,Yes
