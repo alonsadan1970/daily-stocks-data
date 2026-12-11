@@ -1,22 +1,22 @@
-generated_at,2026-12-11T11:00:11.405818+02:00,vol_5h_date,2026-12-10,vol_status,STALE
+generated_at,2026-12-11T11:30:10.186892+02:00,vol_5h_date,2026-12-10,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-GEV,GE Vernova Inc. Common Stock,NYSE,691.76,741.49,-49.73,-6.70676,2026-12-11T09:00:00.866511+00:00,Yes
-CAT,"Caterpillar, Inc. Common Stock",NYSE,530.2,574.87,-44.67,-7.77045,2026-12-11T09:00:00.866511+00:00,Yes
-LLY,Eli Lilly and Company Common Stock,NYSE,1369.98,1407.69,-37.71,-2.67885,2026-12-11T09:00:00.866511+00:00,Yes
-STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,504.57,537.92,-33.35,-6.1998,2026-12-11T09:00:00.866511+00:00,Yes
-CIEN,Ciena Corporation Common Stock,NYSE,233.57,264.25,-30.68,-11.6102,2026-12-11T09:00:00.866511+00:00,Yes
-AMD,"Advanced Micro Devices, Inc. - Common Stock",NASDAQ,407.45,437.85,-30.4,-6.94302,2026-12-11T09:00:00.866511+00:00,Yes
-LITE,Lumentum Holdings Inc. - Common Stock,NASDAQ,552.6,582.62,-30.02,-5.15259,2026-12-11T09:00:00.866511+00:00,Yes
-AMAT,"Applied Materials, Inc. - Common Stock",NASDAQ,296.9,325.98,-29.08,-8.9208,2026-12-11T09:00:00.866511+00:00,Yes
-GS,"Goldman Sachs Group, Inc. (The) Common Stock",NYSE,790.64,816.21,-25.57,-3.13277,2026-12-11T09:00:00.866511+00:00,Yes
-STRL,"Sterling Infrastructure, Inc. - Common Stock",NASDAQ,274.62,298.91,-24.29,-8.12619,2026-12-11T09:00:00.866511+00:00,Yes
-DELL,Dell Technologies Inc. Class C Common Stock,NYSE,329.99,354.01,-24.02,-6.78512,2026-12-11T09:00:00.866511+00:00,Yes
-NET,"Cloudflare, Inc. Class A Common Stock",NYSE,330.87,349.6,-18.73,-5.35755,2026-12-11T09:00:00.866511+00:00,Yes
-WDC,Western Digital Corporation - Common Stock,NASDAQ,296.74,315.181,-18.4411,-5.85096,2026-12-11T09:00:00.866511+00:00,Yes
-ADI,"Analog Devices, Inc. - Common Stock",NASDAQ,327.89,345.51,-17.62,-5.09971,2026-12-11T09:00:00.866511+00:00,Yes
-TER,"Teradyne, Inc. - Common Stock",NASDAQ,211.44,228.66,-17.22,-7.53083,2026-12-11T09:00:00.866511+00:00,Yes
-PANW,"Palo Alto Networks, Inc. - Common Stock",NASDAQ,439.12,455.87,-16.75,-3.67429,2026-12-11T09:00:00.866511+00:00,Yes
-SNPS,"Synopsys, Inc. - Common Stock",NASDAQ,442.37,457.33,-14.96,-3.27116,2026-12-11T09:00:00.866511+00:00,Yes
-COST,Costco Wholesale Corporation - Common Stock,NASDAQ,1066.32,1081.25,-14.9301,-1.38081,2026-12-11T09:00:00.866511+00:00,Yes
-TXN,Texas Instruments Incorporated - Common Stock,NASDAQ,269.79,284.52,-14.73,-5.17713,2026-12-11T09:00:00.866511+00:00,Yes
-TTWO,"Take-Two Interactive Software, Inc. - Common Stock",NASDAQ,225.8,240.51,-14.71,-6.11617,2026-12-11T09:00:00.866511+00:00,Yes
+DELL,Dell Technologies Inc. Class C Common Stock,NYSE,305.2,329.99,-24.539978,-7.4422207,2026-12-11T09:30:00.892522+00:00,Yes
+ADI,"Analog Devices, Inc. - Common Stock",NASDAQ,327.89,345.51,-17.62,-5.09971,2026-12-11T09:30:00.892522+00:00,Yes
+SNPS,"Synopsys, Inc. - Common Stock",NASDAQ,442.37,457.33,-14.96,-3.27116,2026-12-11T09:30:00.892522+00:00,Yes
+COST,Costco Wholesale Corporation - Common Stock,NASDAQ,1066.32,1081.25,-14.9301,-1.38081,2026-12-11T09:30:00.892522+00:00,Yes
+FNV,Franco-Nevada Corporation,NYSE,257.22,271.67,-14.45,-5.31896,2026-12-11T09:30:00.892522+00:00,Yes
+TRV,"The Travelers Companies, Inc. Common Stock",NYSE,390.8,404.91,-14.11,-3.48473,2026-12-11T09:30:00.892522+00:00,Yes
+KEYS,Keysight Technologies Inc. Common Stock,NYSE,287.78,300.67,-12.89,-4.2871,2026-12-11T09:30:00.892522+00:00,Yes
+MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock",NASDAQ,217.4,229.32,-11.92,-5.19798,2026-12-11T09:30:00.892522+00:00,Yes
+LITE,Lumentum Holdings Inc. - Common Stock,NASDAQ,541.21,552.6,-11.389954,-2.061157,2026-12-11T09:30:00.892522+00:00,Yes
+ROP,"Roper Technologies, Inc. - Common Stock",NASDAQ,472.56,483.73,-11.17,-2.30914,2026-12-11T09:30:00.892522+00:00,Yes
+META,"Meta Platforms, Inc. - Class A Common Stock",NASDAQ,638.37,649.34,-10.970032,-1.6894125,2026-12-11T09:30:00.892522+00:00,Yes
+NEU,NewMarket Corp Common Stock,NYSE,692.74,703.62,-10.88,-1.54629,2026-12-11T09:30:00.892522+00:00,Yes
+GEV,GE Vernova Inc. Common Stock,NYSE,680.94,691.76,-10.820007,-1.5641273,2026-12-11T09:30:00.892522+00:00,Yes
+FN,Fabrinet Ordinary Shares,NYSE,325.8,336.56,-10.76,-3.19706,2026-12-11T09:30:00.892522+00:00,Yes
+RCL,Royal Caribbean Cruises Ltd. Common Stock,NYSE,326.47,336.33,-9.85999,-2.93164,2026-12-11T09:30:00.892522+00:00,Yes
+JNJ,Johnson & Johnson Common Stock,NYSE,257.19,266.58,-9.38998,-3.52239,2026-12-11T09:30:00.892522+00:00,Yes
+VLO,Valero Energy Corporation Common Stock,NYSE,336.0,345.05,-9.049988,-2.6228049,2026-12-11T09:30:00.892522+00:00,Yes
+HON,Honeywell International Inc. - Common Stock,NASDAQ,227.16,235.83,-8.67,-3.67638,2026-12-11T09:30:00.892522+00:00,Yes
+STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,496.4,504.57,-8.170013,-1.6192031,2026-12-11T09:30:00.892522+00:00,Yes
+APPF,"AppFolio, Inc. - Class A Common Stock",NASDAQ,206.16,213.77,-7.61,-3.5599,2026-12-11T09:30:00.892522+00:00,Yes
