@@ -1,22 +1,22 @@
-generated_at,2026-12-11T10:30:10.620477+02:00,vol_5h_date,2026-12-10,vol_status,STALE
+generated_at,2026-12-11T11:00:11.405818+02:00,vol_5h_date,2026-12-10,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ,1247.01,1309.24,-62.23,-4.75314,2026-12-11T08:30:00.376361+00:00,Yes
-GEV,GE Vernova Inc. Common Stock,NYSE,691.76,741.49,-49.73,-6.70676,2026-12-11T08:30:00.376361+00:00,Yes
-CAT,"Caterpillar, Inc. Common Stock",NYSE,530.2,574.87,-44.67,-7.77045,2026-12-11T08:30:00.376361+00:00,Yes
-LLY,Eli Lilly and Company Common Stock,NYSE,1369.98,1407.69,-37.71,-2.67885,2026-12-11T08:30:00.376361+00:00,Yes
-STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,504.57,537.92,-33.35,-6.1998,2026-12-11T08:30:00.376361+00:00,Yes
-CIEN,Ciena Corporation Common Stock,NYSE,233.57,264.25,-30.68,-11.6102,2026-12-11T08:30:00.376361+00:00,Yes
-AMD,"Advanced Micro Devices, Inc. - Common Stock",NASDAQ,407.45,437.85,-30.4,-6.94302,2026-12-11T08:30:00.376361+00:00,Yes
-LITE,Lumentum Holdings Inc. - Common Stock,NASDAQ,552.6,582.62,-30.02,-5.15259,2026-12-11T08:30:00.376361+00:00,Yes
-MU,"Micron Technology, Inc. - Common Stock",NASDAQ,709.77,739.08,-29.31,-3.96574,2026-12-11T08:30:00.376361+00:00,Yes
-AMAT,"Applied Materials, Inc. - Common Stock",NASDAQ,296.9,325.98,-29.08,-8.9208,2026-12-11T08:30:00.376361+00:00,Yes
-GS,"Goldman Sachs Group, Inc. (The) Common Stock",NYSE,790.64,816.21,-25.57,-3.13277,2026-12-11T08:30:00.376361+00:00,Yes
-STRL,"Sterling Infrastructure, Inc. - Common Stock",NASDAQ,274.62,298.91,-24.29,-8.12619,2026-12-11T08:30:00.376361+00:00,Yes
-DELL,Dell Technologies Inc. Class C Common Stock,NYSE,329.99,354.01,-24.02,-6.78512,2026-12-11T08:30:00.376361+00:00,Yes
-NET,"Cloudflare, Inc. Class A Common Stock",NYSE,330.87,349.6,-18.73,-5.35755,2026-12-11T08:30:00.376361+00:00,Yes
-WDC,Western Digital Corporation - Common Stock,NASDAQ,296.74,315.181,-18.4411,-5.85096,2026-12-11T08:30:00.376361+00:00,Yes
-ADI,"Analog Devices, Inc. - Common Stock",NASDAQ,327.89,345.51,-17.62,-5.09971,2026-12-11T08:30:00.376361+00:00,Yes
-TER,"Teradyne, Inc. - Common Stock",NASDAQ,211.44,228.66,-17.22,-7.53083,2026-12-11T08:30:00.376361+00:00,Yes
-PANW,"Palo Alto Networks, Inc. - Common Stock",NASDAQ,439.12,455.87,-16.75,-3.67429,2026-12-11T08:30:00.376361+00:00,Yes
-MSFT,Microsoft Corporation - Common Stock,NASDAQ,441.6,457.89,-16.29,-3.55762,2026-12-11T08:30:00.376361+00:00,Yes
-TSM,Taiwan Semiconductor Manufacturing Company Ltd.,NYSE,324.26,340.37,-16.1099,-4.73305,2026-12-11T08:30:00.376361+00:00,Yes
+GEV,GE Vernova Inc. Common Stock,NYSE,691.76,741.49,-49.73,-6.70676,2026-12-11T09:00:00.866511+00:00,Yes
+CAT,"Caterpillar, Inc. Common Stock",NYSE,530.2,574.87,-44.67,-7.77045,2026-12-11T09:00:00.866511+00:00,Yes
+LLY,Eli Lilly and Company Common Stock,NYSE,1369.98,1407.69,-37.71,-2.67885,2026-12-11T09:00:00.866511+00:00,Yes
+STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,504.57,537.92,-33.35,-6.1998,2026-12-11T09:00:00.866511+00:00,Yes
+CIEN,Ciena Corporation Common Stock,NYSE,233.57,264.25,-30.68,-11.6102,2026-12-11T09:00:00.866511+00:00,Yes
+AMD,"Advanced Micro Devices, Inc. - Common Stock",NASDAQ,407.45,437.85,-30.4,-6.94302,2026-12-11T09:00:00.866511+00:00,Yes
+LITE,Lumentum Holdings Inc. - Common Stock,NASDAQ,552.6,582.62,-30.02,-5.15259,2026-12-11T09:00:00.866511+00:00,Yes
+AMAT,"Applied Materials, Inc. - Common Stock",NASDAQ,296.9,325.98,-29.08,-8.9208,2026-12-11T09:00:00.866511+00:00,Yes
+GS,"Goldman Sachs Group, Inc. (The) Common Stock",NYSE,790.64,816.21,-25.57,-3.13277,2026-12-11T09:00:00.866511+00:00,Yes
+STRL,"Sterling Infrastructure, Inc. - Common Stock",NASDAQ,274.62,298.91,-24.29,-8.12619,2026-12-11T09:00:00.866511+00:00,Yes
+DELL,Dell Technologies Inc. Class C Common Stock,NYSE,329.99,354.01,-24.02,-6.78512,2026-12-11T09:00:00.866511+00:00,Yes
+NET,"Cloudflare, Inc. Class A Common Stock",NYSE,330.87,349.6,-18.73,-5.35755,2026-12-11T09:00:00.866511+00:00,Yes
+WDC,Western Digital Corporation - Common Stock,NASDAQ,296.74,315.181,-18.4411,-5.85096,2026-12-11T09:00:00.866511+00:00,Yes
+ADI,"Analog Devices, Inc. - Common Stock",NASDAQ,327.89,345.51,-17.62,-5.09971,2026-12-11T09:00:00.866511+00:00,Yes
+TER,"Teradyne, Inc. - Common Stock",NASDAQ,211.44,228.66,-17.22,-7.53083,2026-12-11T09:00:00.866511+00:00,Yes
+PANW,"Palo Alto Networks, Inc. - Common Stock",NASDAQ,439.12,455.87,-16.75,-3.67429,2026-12-11T09:00:00.866511+00:00,Yes
+SNPS,"Synopsys, Inc. - Common Stock",NASDAQ,442.37,457.33,-14.96,-3.27116,2026-12-11T09:00:00.866511+00:00,Yes
+COST,Costco Wholesale Corporation - Common Stock,NASDAQ,1066.32,1081.25,-14.9301,-1.38081,2026-12-11T09:00:00.866511+00:00,Yes
+TXN,Texas Instruments Incorporated - Common Stock,NASDAQ,269.79,284.52,-14.73,-5.17713,2026-12-11T09:00:00.866511+00:00,Yes
+TTWO,"Take-Two Interactive Software, Inc. - Common Stock",NASDAQ,225.8,240.51,-14.71,-6.11617,2026-12-11T09:00:00.866511+00:00,Yes
