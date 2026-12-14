@@ -1,22 +1,22 @@
-generated_at,2026-12-14T13:00:11.589689+02:00,vol_5h_date,2026-12-11,vol_status,STALE
+generated_at,2026-12-14T13:30:11.674443+02:00,vol_5h_date,2026-12-11,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-DGNX,Diginex Limited - Ordinary Shares,NASDAQ,11.0,1.08,9.92,918.51843,2026-12-14T11:00:01.380207+00:00,No
-ALK,"Alaska Air Group, Inc. Common Stock",NYSE,39.09,35.06,4.03,11.4946,2026-12-14T11:00:01.380207+00:00,Yes
-ALGT,Allegiant Travel Company - Common Stock,NASDAQ,95.34,86.22,9.119995,10.577586,2026-12-14T11:00:01.380207+00:00,Yes
-MTDR,Matador Resources Company Common Stock,NYSE,42.61,47.18,-4.57,-9.68631,2026-12-14T11:00:01.380207+00:00,Yes
-MUR,Murphy Oil Corporation Common Stock,NYSE,27.44,30.33,-2.89,-9.52852,2026-12-14T11:00:01.380207+00:00,Yes
-NOG,"Northern Oil and Gas, Inc. Common Stock",NYSE,19.53,21.56,-2.03,-9.41558,2026-12-14T11:00:01.380207+00:00,Yes
-TDW,Tidewater Inc. Common Stock,NYSE,70.25,77.31,-7.06,-9.13206,2026-12-14T11:00:01.380207+00:00,Yes
-XRN,Chiron Real Estate Inc. Common Stock,NYSE,35.09,32.16,2.93,9.1107,2026-12-14T11:00:01.380207+00:00,Yes
-TALO,"Talos Energy, Inc. Common Stock",NYSE,13.36,14.67,-1.31,-8.92979,2026-12-14T11:00:01.380207+00:00,Yes
-SM,SM Energy Company Common Stock,NYSE,27.08,29.73,-2.65,-8.91355,2026-12-14T11:00:01.380207+00:00,Yes
-MAX,"MediaAlpha, Inc. Class A Common Stock",NYSE,13.42,14.62,-1.2,-8.20793,2026-12-14T11:00:01.380207+00:00,No
-CRC,California Resources Corporation Common Stock,NYSE,39.84,43.34,-3.5,-8.07568,2026-12-14T11:00:01.380207+00:00,Yes
-BGX,Blackstone Long Short Credit Income Fund Common Shares,NYSE,11.24,10.44,0.8,7.66284,2026-12-14T11:00:01.380207+00:00,Yes
-OVV,Ovintiv Inc. (DE),NYSE,55.53,60.07,-4.54,-7.55785,2026-12-14T11:00:01.380207+00:00,Yes
-VTS,"Vitesse Energy, Inc. Common Stock",NYSE,12.7,13.69,-0.99,-7.23155,2026-12-14T11:00:01.380207+00:00,Yes
-CVE,Cenovus Energy Inc Common Stock,NYSE,25.62,27.45,-1.83,-6.66667,2026-12-14T11:00:01.380207+00:00,Yes
-HBAN,Huntington Bancshares Incorporated - Common Stock,NASDAQ,12.64,13.54,-0.8999996,-6.6469693,2026-12-14T11:00:01.380207+00:00,Yes
-FLEX,Flex Ltd. - Ordinary Shares,NASDAQ,70.91,66.63,4.2800064,6.4235425,2026-12-14T11:00:01.380207+00:00,Yes
-CPS,Cooper-Standard Holdings Inc. Common Stock,NYSE,17.64,16.6,1.04,6.26505,2026-12-14T11:00:01.380207+00:00,Yes
-LB,LandBridge Corporation Class A Common Stock,NYSE,72.37,77.16,-4.79,-6.20788,2026-12-14T11:00:01.380207+00:00,Yes
+DGNX,Diginex Limited - Ordinary Shares,NASDAQ,11.0,1.08,9.92,918.51843,2026-12-14T11:30:01.478768+00:00,No
+ALK,"Alaska Air Group, Inc. Common Stock",NYSE,39.09,35.06,4.03,11.4946,2026-12-14T11:30:01.478768+00:00,Yes
+ALGT,Allegiant Travel Company - Common Stock,NASDAQ,95.34,86.22,9.119995,10.577586,2026-12-14T11:30:01.478768+00:00,Yes
+MTDR,Matador Resources Company Common Stock,NYSE,42.61,47.18,-4.57,-9.68631,2026-12-14T11:30:01.478768+00:00,Yes
+MUR,Murphy Oil Corporation Common Stock,NYSE,27.44,30.33,-2.89,-9.52852,2026-12-14T11:30:01.478768+00:00,Yes
+NOG,"Northern Oil and Gas, Inc. Common Stock",NYSE,19.53,21.56,-2.03,-9.41558,2026-12-14T11:30:01.478768+00:00,Yes
+TDW,Tidewater Inc. Common Stock,NYSE,70.25,77.31,-7.06,-9.13206,2026-12-14T11:30:01.478768+00:00,Yes
+XRN,Chiron Real Estate Inc. Common Stock,NYSE,35.09,32.16,2.93,9.1107,2026-12-14T11:30:01.478768+00:00,Yes
+TALO,"Talos Energy, Inc. Common Stock",NYSE,13.36,14.67,-1.31,-8.92979,2026-12-14T11:30:01.478768+00:00,Yes
+SM,SM Energy Company Common Stock,NYSE,27.08,29.73,-2.65,-8.91355,2026-12-14T11:30:01.478768+00:00,Yes
+MAX,"MediaAlpha, Inc. Class A Common Stock",NYSE,13.42,14.62,-1.2,-8.20793,2026-12-14T11:30:01.478768+00:00,No
+CRC,California Resources Corporation Common Stock,NYSE,39.84,43.34,-3.5,-8.07568,2026-12-14T11:30:01.478768+00:00,Yes
+BGX,Blackstone Long Short Credit Income Fund Common Shares,NYSE,11.24,10.44,0.8,7.66284,2026-12-14T11:30:01.478768+00:00,Yes
+OVV,Ovintiv Inc. (DE),NYSE,55.53,60.07,-4.54,-7.55785,2026-12-14T11:30:01.478768+00:00,Yes
+VTS,"Vitesse Energy, Inc. Common Stock",NYSE,12.7,13.69,-0.99,-7.23155,2026-12-14T11:30:01.478768+00:00,Yes
+CVE,Cenovus Energy Inc Common Stock,NYSE,25.62,27.45,-1.83,-6.66667,2026-12-14T11:30:01.478768+00:00,Yes
+HBAN,Huntington Bancshares Incorporated - Common Stock,NASDAQ,12.64,13.54,-0.8999996,-6.6469693,2026-12-14T11:30:01.478768+00:00,Yes
+FLEX,Flex Ltd. - Ordinary Shares,NASDAQ,70.91,66.63,4.2800064,6.4235425,2026-12-14T11:30:01.478768+00:00,Yes
+CPS,Cooper-Standard Holdings Inc. Common Stock,NYSE,17.64,16.6,1.04,6.26505,2026-12-14T11:30:01.478768+00:00,Yes
+LB,LandBridge Corporation Class A Common Stock,NYSE,72.37,77.16,-4.79,-6.20788,2026-12-14T11:30:01.478768+00:00,Yes
