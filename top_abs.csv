@@ -1,22 +1,22 @@
-generated_at,2026-12-15T10:30:12.605667+02:00,vol_5h_date,2026-12-14,vol_status,STALE
+generated_at,2026-12-15T11:00:14.099552+02:00,vol_5h_date,2026-12-14,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ,1271.57,1313.11,-41.54,-3.16349,2026-12-15T08:30:01.480489+00:00,Yes
-META,"Meta Platforms, Inc. - Class A Common Stock",NASDAQ,659.14,686.815,-27.675,-4.02947,2026-12-15T08:30:01.480489+00:00,Yes
-TTWO,"Take-Two Interactive Software, Inc. - Common Stock",NASDAQ,210.15,231.96,-21.81,-9.40249,2026-12-15T08:30:01.480489+00:00,Yes
-GEV,GE Vernova Inc. Common Stock,NYSE,703.58,684.93,18.65,2.72291,2026-12-15T08:30:01.480489+00:00,Yes
-MU,"Micron Technology, Inc. - Common Stock",NASDAQ,739.65,756.75,-17.1,-2.25966,2026-12-15T08:30:01.480489+00:00,Yes
-RACE,Ferrari N.V. Common Shares,NYSE,392.13,409.04,-16.91,-4.13407,2026-12-15T08:30:01.480489+00:00,Yes
-APP,Applovin Corporation - Class A Common Stock,NASDAQ,431.93,448.53,-16.6,-3.70098,2026-12-15T08:30:01.480489+00:00,Yes
-STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,525.71,509.54,16.17,3.17345,2026-12-15T08:30:01.480489+00:00,Yes
-EXPE,"Expedia Group, Inc. - Common Stock",NASDAQ,240.74,256.17,-15.43,-6.02335,2026-12-15T08:30:01.480489+00:00,Yes
-ORKA,"Oruka Therapeutics, Inc. - Common Stock",NASDAQ,109.37,94.07,15.3,16.2645,2026-12-15T08:30:01.480489+00:00,Yes
-RCL,Royal Caribbean Cruises Ltd. Common Stock,NYSE,316.0,330.94,-14.94,-4.51441,2026-12-15T08:30:01.480489+00:00,Yes
-TXN,Texas Instruments Incorporated - Common Stock,NASDAQ,261.85,275.85,-14.0,-5.07522,2026-12-15T08:30:01.480489+00:00,Yes
-TSLA,"Tesla, Inc.  - Common Stock",NASDAQ,362.57,349.17,13.4,3.83767,2026-12-15T08:30:01.480489+00:00,Yes
-SNOW,Snowflake Inc. Common Stock,NYSE,278.1,265.0,13.1,4.9434,2026-12-15T08:30:01.480489+00:00,Yes
-AMAT,"Applied Materials, Inc. - Common Stock",NASDAQ,297.27,309.87,-12.6,-4.06622,2026-12-15T08:30:01.480489+00:00,Yes
-COST,Costco Wholesale Corporation - Common Stock,NASDAQ,1036.56,1048.88,-12.3199,-1.17458,2026-12-15T08:30:01.480489+00:00,Yes
-ADI,"Analog Devices, Inc. - Common Stock",NASDAQ,326.83,338.61,-11.78,-3.47893,2026-12-15T08:30:01.480489+00:00,Yes
-AMD,"Advanced Micro Devices, Inc. - Common Stock",NASDAQ,408.5,420.28,-11.78,-2.80289,2026-12-15T08:30:01.480489+00:00,Yes
-MSFT,Microsoft Corporation - Common Stock,NASDAQ,428.19,439.91,-11.72,-2.66418,2026-12-15T08:30:01.480489+00:00,Yes
-MSGK,MSG Knickerbockers Corp. Class A Common Stock,NYSE,323.05,334.7,-11.65,-3.48074,2026-12-15T08:30:01.480489+00:00,Yes
+ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ,1271.57,1313.11,-41.54,-3.16349,2026-12-15T09:00:01.552229+00:00,Yes
+META,"Meta Platforms, Inc. - Class A Common Stock",NASDAQ,659.14,686.815,-27.675,-4.02947,2026-12-15T09:00:01.552229+00:00,Yes
+TTWO,"Take-Two Interactive Software, Inc. - Common Stock",NASDAQ,210.15,231.96,-21.81,-9.40249,2026-12-15T09:00:01.552229+00:00,Yes
+GEV,GE Vernova Inc. Common Stock,NYSE,703.58,684.93,18.65,2.72291,2026-12-15T09:00:01.552229+00:00,Yes
+NET,"Cloudflare, Inc. Class A Common Stock",NYSE,330.06,311.54,18.600006,5.9718766,2026-12-15T09:00:01.552229+00:00,Yes
+MU,"Micron Technology, Inc. - Common Stock",NASDAQ,756.76,739.65,17.109985,2.313254,2026-12-15T09:00:01.552229+00:00,Yes
+RACE,Ferrari N.V. Common Shares,NYSE,392.13,409.04,-16.91,-4.13407,2026-12-15T09:00:01.552229+00:00,Yes
+APP,Applovin Corporation - Class A Common Stock,NASDAQ,431.93,448.53,-16.6,-3.70098,2026-12-15T09:00:01.552229+00:00,Yes
+STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,525.71,509.54,16.17,3.17345,2026-12-15T09:00:01.552229+00:00,Yes
+EXPE,"Expedia Group, Inc. - Common Stock",NASDAQ,240.74,256.17,-15.43,-6.02335,2026-12-15T09:00:01.552229+00:00,Yes
+ORKA,"Oruka Therapeutics, Inc. - Common Stock",NASDAQ,109.37,94.07,15.3,16.2645,2026-12-15T09:00:01.552229+00:00,Yes
+RCL,Royal Caribbean Cruises Ltd. Common Stock,NYSE,316.0,330.94,-14.94,-4.51441,2026-12-15T09:00:01.552229+00:00,Yes
+TXN,Texas Instruments Incorporated - Common Stock,NASDAQ,261.85,275.85,-14.0,-5.07522,2026-12-15T09:00:01.552229+00:00,Yes
+SNOW,Snowflake Inc. Common Stock,NYSE,278.1,265.0,13.1,4.9434,2026-12-15T09:00:01.552229+00:00,Yes
+AMAT,"Applied Materials, Inc. - Common Stock",NASDAQ,297.27,309.87,-12.6,-4.06622,2026-12-15T09:00:01.552229+00:00,Yes
+COST,Costco Wholesale Corporation - Common Stock,NASDAQ,1036.56,1048.88,-12.3199,-1.17458,2026-12-15T09:00:01.552229+00:00,Yes
+ADI,"Analog Devices, Inc. - Common Stock",NASDAQ,326.83,338.61,-11.78,-3.47893,2026-12-15T09:00:01.552229+00:00,Yes
+AMD,"Advanced Micro Devices, Inc. - Common Stock",NASDAQ,408.5,420.28,-11.78,-2.80289,2026-12-15T09:00:01.552229+00:00,Yes
+MSFT,Microsoft Corporation - Common Stock,NASDAQ,428.19,439.91,-11.72,-2.66418,2026-12-15T09:00:01.552229+00:00,Yes
+MSGK,MSG Knickerbockers Corp. Class A Common Stock,NYSE,323.05,334.7,-11.65,-3.48074,2026-12-15T09:00:01.552229+00:00,Yes
