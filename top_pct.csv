@@ -1,22 +1,22 @@
-generated_at,2026-12-15T11:00:14.099552+02:00,vol_5h_date,2026-12-14,vol_status,STALE
+generated_at,2026-12-15T11:30:12.173980+02:00,vol_5h_date,2026-12-14,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-ORKA,"Oruka Therapeutics, Inc. - Common Stock",NASDAQ,109.37,94.07,15.3,16.2645,2026-12-15T09:00:01.552229+00:00,Yes
-LYEL,"Lyell Immunopharma, Inc. - Common Stock",NASDAQ,13.12,15.56,-2.44,-15.6812,2026-12-15T09:00:01.552229+00:00,Yes
-SLS,"SELLAS Life Sciences Group, Inc.  - Common Stock",NASDAQ,14.155,16.56,-2.405,-14.5229,2026-12-15T09:00:01.552229+00:00,Yes
-PRM,Perimeter Group Inc. Common Stock,NYSE,31.5,28.25,3.25,11.5044,2026-12-15T09:00:01.552229+00:00,Yes
-SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,22.605,25.16,-2.555,-10.155,2026-12-15T09:00:01.552229+00:00,Yes
-RH,RH Common Stock,NYSE,58.07,64.46,-6.39,-9.91312,2026-12-15T09:00:01.552229+00:00,Yes
-BHF,"Brighthouse Financial, Inc. - Common Stock",NASDAQ,29.49,26.835,2.655,9.8938,2026-12-15T09:00:01.552229+00:00,Yes
-MLKN,"MillerKnoll, Inc. - Common Stock",NASDAQ,16.84,18.64,-1.8,-9.65665,2026-12-15T09:00:01.552229+00:00,Yes
-TTWO,"Take-Two Interactive Software, Inc. - Common Stock",NASDAQ,210.15,231.96,-21.81,-9.40249,2026-12-15T09:00:01.552229+00:00,Yes
-BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,14.49,15.88,-1.39,-8.75315,2026-12-15T09:00:01.552229+00:00,No
-BMY,Bristol-Myers Squibb Company Common Stock,NYSE,54.87,59.9,-5.03,-8.39733,2026-12-15T09:00:01.552229+00:00,Yes
-CRSP,CRISPR Therapeutics AG - Common Shares,NASDAQ,39.43,42.98,-3.55,-8.25965,2026-12-15T09:00:01.552229+00:00,Yes
-OUST,"Ouster, Inc. - Common Stock",NASDAQ,25.73,27.84,-2.11,-7.57902,2026-12-15T09:00:01.552229+00:00,Yes
-ECO,Okeanis Eco Tankers Corp. Common Stock,NYSE,73.43,79.45,-6.02,-7.57709,2026-12-15T09:00:01.552229+00:00,Yes
-SRPT,"Sarepta Therapeutics, Inc. - Common Stock",NASDAQ,12.97,14.02,-1.05,-7.4893,2026-12-15T09:00:01.552229+00:00,Yes
-LNC,Lincoln National Corporation Common Stock,NYSE,36.74,34.22,2.52,7.36412,2026-12-15T09:00:01.552229+00:00,Yes
-CTRI,"Centuri Holdings, Inc. Common Stock",NYSE,22.47,20.95,1.52,7.25536,2026-12-15T09:00:01.552229+00:00,Yes
-FRO,Frontline Plc Ordinary Shares,NYSE,41.56,44.74,-3.18,-7.10773,2026-12-15T09:00:01.552229+00:00,Yes
-DHT,"DHT Holdings, Inc.",NYSE,20.01,21.54,-1.53,-7.10307,2026-12-15T09:00:01.552229+00:00,Yes
-ECBK,"ECB Bancorp, Inc. - Common Stock",NASDAQ,20.38,21.87,-1.49,-6.81299,2026-12-15T09:00:01.552229+00:00,Yes
+ORKA,"Oruka Therapeutics, Inc. - Common Stock",NASDAQ,109.37,94.07,15.3,16.2645,2026-12-15T09:30:01.517619+00:00,Yes
+LYEL,"Lyell Immunopharma, Inc. - Common Stock",NASDAQ,13.12,15.56,-2.44,-15.6812,2026-12-15T09:30:01.517619+00:00,Yes
+PRM,Perimeter Group Inc. Common Stock,NYSE,31.5,28.25,3.25,11.5044,2026-12-15T09:30:01.517619+00:00,Yes
+RH,RH Common Stock,NYSE,58.07,64.46,-6.39,-9.91312,2026-12-15T09:30:01.517619+00:00,Yes
+BHF,"Brighthouse Financial, Inc. - Common Stock",NASDAQ,29.49,26.835,2.655,9.8938,2026-12-15T09:30:01.517619+00:00,Yes
+MLKN,"MillerKnoll, Inc. - Common Stock",NASDAQ,16.84,18.64,-1.8,-9.65665,2026-12-15T09:30:01.517619+00:00,Yes
+BMY,Bristol-Myers Squibb Company Common Stock,NYSE,54.87,59.9,-5.03,-8.39733,2026-12-15T09:30:01.517619+00:00,Yes
+ECO,Okeanis Eco Tankers Corp. Common Stock,NYSE,73.43,79.45,-6.02,-7.57709,2026-12-15T09:30:01.517619+00:00,Yes
+SRPT,"Sarepta Therapeutics, Inc. - Common Stock",NASDAQ,12.97,14.02,-1.05,-7.4893,2026-12-15T09:30:01.517619+00:00,Yes
+LNC,Lincoln National Corporation Common Stock,NYSE,36.74,34.22,2.52,7.36412,2026-12-15T09:30:01.517619+00:00,Yes
+CTRI,"Centuri Holdings, Inc. Common Stock",NYSE,22.47,20.95,1.52,7.25536,2026-12-15T09:30:01.517619+00:00,Yes
+DHT,"DHT Holdings, Inc.",NYSE,20.01,21.54,-1.53,-7.10307,2026-12-15T09:30:01.517619+00:00,Yes
+ECBK,"ECB Bancorp, Inc. - Common Stock",NASDAQ,20.38,21.87,-1.49,-6.81299,2026-12-15T09:30:01.517619+00:00,Yes
+DDOG,"Datadog, Inc. - Class A Common Stock",NASDAQ,176.0,165.35,10.65,6.44088,2026-12-15T09:30:01.517619+00:00,Yes
+EXPE,"Expedia Group, Inc. - Common Stock",NASDAQ,240.74,256.17,-15.43,-6.02335,2026-12-15T09:30:01.517619+00:00,Yes
+ARHS,"Arhaus, Inc. - Class A Common Stock",NASDAQ,10.01,10.645,-0.635,-5.96524,2026-12-15T09:30:01.517619+00:00,Yes
+KEP,Korea Electric Power Corporation Common Stock,NYSE,10.57,9.98,0.59,5.91183,2026-12-15T09:30:01.517619+00:00,Yes
+NET,"Cloudflare, Inc. Class A Common Stock",NYSE,329.4,311.54,17.940002,5.75997,2026-12-15T09:30:01.517619+00:00,Yes
+BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,13.66,14.49,-0.8299999,-5.728088,2026-12-15T09:30:01.517619+00:00,No
+ARQQ,Arqit Quantum Inc. - Ordinary Shares,NASDAQ,15.31,16.23,-0.919999,-5.66851,2026-12-15T09:30:01.517619+00:00,No
