@@ -1,4 +1,4 @@
-generated_at,2026-12-19T03:38:55.450153+02:00,vol_5h_date,2026-12-18,vol_status,STALE
+generated_at,2026-12-19T04:25:15.571183+02:00,vol_5h_date,2026-12-18,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
 NET,"Cloudflare, Inc. Class A Common Stock",NYSE,380.5,374.83,5.6700134,1.5126894,2026-12-19T01:38:46.442412+00:00,Yes
 NVMI,Nova Ltd. - Ordinary Shares,NASDAQ,326.74,330.25,-3.51001,-1.06283,2026-12-19T01:38:46.442412+00:00,Yes
