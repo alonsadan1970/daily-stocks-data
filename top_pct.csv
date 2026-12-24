@@ -1,22 +1,22 @@
-generated_at,2026-12-24T10:30:54.931959+02:00,vol_5h_date,2026-12-23,vol_status,STALE
+generated_at,2026-12-24T11:00:18.879739+02:00,vol_5h_date,2026-12-23,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-SA,"Seabridge Gold, Inc. Common Shares New",NYSE,24.65,21.52,3.13,14.5446,2026-12-24T08:00:01.429445+00:00,Yes
-CYPH,Cypherpunk Technologies Inc. - Common Stock,NASDAQ,12.08,10.795,1.285,11.9037,2026-12-24T08:00:01.429445+00:00,No
-HUBG,"Hub Group, Inc. - Class A Common Stock",NASDAQ,18.16,20.54,-2.38,-11.5872,2026-12-24T08:00:01.429445+00:00,No
-ANT,"Anthropic, PBC - Class A Common Stock",NASDAQ,152.91,137.85,15.06,10.9249,2026-12-24T08:00:01.429445+00:00,Yes
-IAM,"Iambic Therapeutics, Inc. - Common Stock",NASDAQ,22.12,20.35,1.77,8.69779,2026-12-24T08:00:01.429445+00:00,No
-APLD,Applied Digital Corporation - Common Stock,NASDAQ,11.58,10.68,0.9,8.42696,2026-12-24T08:00:01.429445+00:00,Yes
-AGLT,"Agility Robotics, Inc. - Ordinary Shares",NASDAQ,14.54,15.82,-1.28,-8.09102,2026-12-24T08:00:01.429445+00:00,No
-ERAS,"Erasca, Inc. - Common Stock",NASDAQ,19.64,18.23,1.41,7.7345,2026-12-24T08:00:01.429445+00:00,Yes
-ARQQ,Arqit Quantum Inc. - Ordinary Shares,NASDAQ,17.65,18.94,-1.29,-6.81099,2026-12-24T08:00:01.429445+00:00,No
-SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,31.09,29.15,1.94,6.65523,2026-12-24T08:00:01.429445+00:00,No
-CRWV,"CoreWeave, Inc. - Class A Common Stock",NASDAQ,55.74,52.27,3.47,6.63861,2026-12-24T08:00:01.429445+00:00,Yes
-RGTI,"Rigetti Computing, Inc.  - Common stock",NASDAQ,10.66,11.39,-0.73,-6.40913,2026-12-24T08:00:01.429445+00:00,Yes
-JLHL,Julong Holding Limited - Class A Ordinary Shares,NASDAQ,12.08,12.86,-0.78,-6.06532,2026-12-24T08:00:01.429445+00:00,No
-AXTI,AXT Inc - Common Stock,NASDAQ,36.6,34.58,2.02,5.84152,2026-12-24T08:00:01.429445+00:00,Yes
-GLSI,"Greenwich LifeSciences, Inc. - Common stock",NASDAQ,15.86,15.01,0.849999,5.66289,2026-12-24T08:00:01.429445+00:00,No
-WULF,TeraWulf Inc. - Common Stock,NASDAQ,10.48,9.92,0.559999,5.64516,2026-12-24T08:30:00.922695+00:00,Yes
-SMCI,"Super Micro Computer, Inc. - Common Stock",NASDAQ,27.4,25.98,1.42,5.46574,2026-12-24T08:00:01.429445+00:00,Yes
-FRVO,Fervo Energy Company - Class A common stock,NASDAQ,17.64,16.74,0.9,5.37634,2026-12-24T08:00:01.429445+00:00,Yes
-COHR,Coherent Corp. Common Stock,NYSE,261.73,248.63,13.1,5.26888,2026-12-24T08:00:01.429445+00:00,Yes
-ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",NASDAQ,28.56,30.12,-1.56,-5.17929,2026-12-24T08:00:01.429445+00:00,Yes
+SA,"Seabridge Gold, Inc. Common Shares New",NYSE,24.65,21.52,3.13,14.5446,2026-12-24T09:00:01.640492+00:00,Yes
+CYPH,Cypherpunk Technologies Inc. - Common Stock,NASDAQ,12.08,10.795,1.285,11.9037,2026-12-24T09:00:01.640492+00:00,No
+HUBG,"Hub Group, Inc. - Class A Common Stock",NASDAQ,18.16,20.54,-2.38,-11.5872,2026-12-24T09:00:01.640492+00:00,No
+IAM,"Iambic Therapeutics, Inc. - Common Stock",NASDAQ,22.12,20.35,1.77,8.69779,2026-12-24T09:00:01.640492+00:00,No
+APLD,Applied Digital Corporation - Common Stock,NASDAQ,11.58,10.68,0.9,8.42696,2026-12-24T09:00:01.640492+00:00,Yes
+AGLT,"Agility Robotics, Inc. - Ordinary Shares",NASDAQ,14.54,15.82,-1.28,-8.09102,2026-12-24T09:00:01.640492+00:00,No
+ERAS,"Erasca, Inc. - Common Stock",NASDAQ,19.64,18.23,1.41,7.7345,2026-12-24T09:00:01.640492+00:00,Yes
+ARQQ,Arqit Quantum Inc. - Ordinary Shares,NASDAQ,17.65,18.94,-1.29,-6.81099,2026-12-24T09:00:01.640492+00:00,No
+SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,31.09,29.15,1.94,6.65523,2026-12-24T09:00:01.640492+00:00,No
+CRWV,"CoreWeave, Inc. - Class A Common Stock",NASDAQ,55.74,52.27,3.47,6.63861,2026-12-24T09:00:01.640492+00:00,Yes
+JLHL,Julong Holding Limited - Class A Ordinary Shares,NASDAQ,12.08,12.86,-0.78,-6.06532,2026-12-24T09:00:01.640492+00:00,No
+AXTI,AXT Inc - Common Stock,NASDAQ,36.6,34.58,2.02,5.84152,2026-12-24T09:00:01.640492+00:00,Yes
+GLSI,"Greenwich LifeSciences, Inc. - Common stock",NASDAQ,15.86,15.01,0.849999,5.66289,2026-12-24T09:00:01.640492+00:00,No
+WULF,TeraWulf Inc. - Common Stock,NASDAQ,10.48,9.92,0.559999,5.64516,2026-12-24T09:00:01.640492+00:00,Yes
+SMCI,"Super Micro Computer, Inc. - Common Stock",NASDAQ,27.4,25.98,1.42,5.46574,2026-12-24T09:00:01.640492+00:00,Yes
+FRVO,Fervo Energy Company - Class A common stock,NASDAQ,17.64,16.74,0.9,5.37634,2026-12-24T09:00:01.640492+00:00,Yes
+COHR,Coherent Corp. Common Stock,NYSE,261.73,248.63,13.1,5.26888,2026-12-24T09:00:01.640492+00:00,Yes
+ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",NASDAQ,28.56,30.12,-1.56,-5.17929,2026-12-24T09:00:01.640492+00:00,Yes
+ADMA,ADMA Biologics Inc - Common Stock,NASDAQ,13.59,12.94,0.650001,5.02319,2026-12-24T09:00:01.640492+00:00,Yes
+MRAM,"Everspin Technologies, Inc. - Common Stock",NASDAQ,12.6,12.01,0.59,4.91257,2026-12-24T09:00:01.640492+00:00,Yes
