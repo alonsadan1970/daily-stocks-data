@@ -1,6 +1,6 @@
-generated_at,2026-12-24T10:00:09.624189+02:00,vol_5h_date,2026-12-23,vol_status,STALE
+generated_at,2026-12-24T10:30:54.931959+02:00,vol_5h_date,2026-12-23,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,606.11,588.19,17.92,3.04663,2026-12-24T08:00:01.429445+00:00,Yes
+STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,606.11,588.19,17.92,3.04663,2026-12-24T08:30:00.922695+00:00,Yes
 GEV,GE Vernova Inc. Common Stock,NYSE,814.77,799.2,15.57,1.9482,2026-12-24T08:00:01.429445+00:00,Yes
 ANT,"Anthropic, PBC - Class A Common Stock",NASDAQ,152.91,137.85,15.06,10.9249,2026-12-24T08:00:01.429445+00:00,Yes
 ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ,1365.01,1350.0,15.01,1.11185,2026-12-24T08:00:01.429445+00:00,Yes
@@ -8,7 +8,7 @@ COHR,Coherent Corp. Common Stock,NYSE,261.73,248.63,13.1,5.26888,2026-12-24T08:0
 DELL,Dell Technologies Inc. Class C Common Stock,NYSE,360.77,348.72,12.05,3.45549,2026-12-24T08:00:01.429445+00:00,Yes
 AMD,"Advanced Micro Devices, Inc. - Common Stock",NASDAQ,487.62,475.64,11.98,2.51871,2026-12-24T08:00:01.429445+00:00,Yes
 LITE,Lumentum Holdings Inc. - Common Stock,NASDAQ,643.99,632.87,11.12,1.75707,2026-12-24T08:00:01.429445+00:00,Yes
-WDC,Western Digital Corporation - Common Stock,NASDAQ,362.62,351.5,11.12,3.16358,2026-12-24T08:00:01.429445+00:00,Yes
+WDC,Western Digital Corporation - Common Stock,NASDAQ,362.62,351.5,11.12,3.16358,2026-12-24T08:30:00.922695+00:00,Yes
 AVGO,Broadcom Inc. - Common Stock,NASDAQ,399.65,388.94,10.71,2.75364,2026-12-24T08:00:01.429445+00:00,Yes
 BE,Bloom Energy Corporation Class A Common Stock,NYSE,217.51,207.01,10.5,5.07222,2026-12-24T08:00:01.429445+00:00,Yes
 CACC,Credit Acceptance Corporation - Common Stock,NASDAQ,461.54,453.04,8.5,1.87621,2026-12-24T08:00:01.429445+00:00,Yes
