@@ -1,4 +1,4 @@
-generated_at,2026-12-31T23:30:12.436212+02:00,vol_5h_date,2026-12-31,vol_status,OK
+generated_at,2027-01-01T01:00:27.830116+02:00,vol_5h_date,2026-12-31,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
 AAPG,Ascentage Pharma Group International - American Depository Shares,NASDAQ,15.72,14.95,0.77000046,5.1505046,2026-12-31T21:30:01.446013+00:00,No
 OCC,Optical Cable Corporation - Common Stock,NASDAQ,10.225,10.67,-0.4449997,-4.1705685,2026-12-31T21:30:01.446013+00:00,Yes

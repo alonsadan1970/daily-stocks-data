@@ -1,4 +1,4 @@
-generated_at,2026-12-31T23:30:12.436212+02:00,vol_5h_date,2026-12-31,vol_status,OK
+generated_at,2027-01-01T01:00:27.830116+02:00,vol_5h_date,2026-12-31,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
 ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ,1356.0,1354.29,1.7099609,0.12626253,2026-12-31T21:30:01.446013+00:00,Yes
 ISRG,"Intuitive Surgical, Inc. - Common Stock",NASDAQ,429.0,430.44,-1.4400024,-0.33454198,2026-12-31T21:30:01.446013+00:00,Yes
