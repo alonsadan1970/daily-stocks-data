@@ -1,22 +1,2 @@
-generated_at,2027-01-01T16:49:06.885676+02:00,vol_5h_date,2026-12-31,vol_status,STALE
+generated_at,2027-01-01T17:00:14.541191+02:00,vol_5h_date,2026-12-31,vol_status,STALE
 symbol,name,exchange,last_price,prev_close,change_abs,change_pct,last_updated,etb
-HBM,Hudbay Minerals Inc. Ordinary Shares (Canada),NYSE,20.44,18.08,2.36,13.0531,2027-01-01T14:48:57.072934+00:00,Yes
-FCX,"Freeport-McMoRan, Inc. Common Stock",NYSE,56.3,50.03,6.27,12.5325,2027-01-01T14:48:57.072934+00:00,Yes
-SLS,"SELLAS Life Sciences Group, Inc.  - Common Stock",NASDAQ,10.24,9.53,0.71,7.45016,2027-01-01T14:48:57.072934+00:00,Yes
-ALK,"Alaska Air Group, Inc. Common Stock",NYSE,34.25,36.69,-2.44,-6.65031,2027-01-01T14:48:57.072934+00:00,Yes
-CHPT,"ChargePoint Holdings, Inc. Common Stock",NYSE,11.21,11.98,-0.77,-6.42738,2027-01-01T14:48:57.072934+00:00,Yes
-WOLF,"Wolfspeed, Inc. Common Stock New",NYSE,25.8,27.55,-1.75,-6.35209,2027-01-01T14:48:57.072934+00:00,No
-ANT,"Anthropic, PBC - Class A Common Stock",NASDAQ,144.7,153.37,-8.67,-5.653,2027-01-01T14:48:57.072934+00:00,Yes
-SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",NASDAQ,26.82,28.39,-1.57,-5.53012,2027-01-01T14:48:57.072934+00:00,Yes
-AAPG,Ascentage Pharma Group International - American Depository Shares,NASDAQ,15.72,14.95,0.77000046,5.1505046,2027-01-01T14:48:57.072934+00:00,No
-AXTI,AXT Inc - Common Stock,NASDAQ,30.65,32.31,-1.66,-5.13773,2027-01-01T14:48:57.072934+00:00,Yes
-NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,NYSE,17.06,17.97,-0.91,-5.06399,2027-01-01T14:48:57.072934+00:00,Yes
-AGLT,"Agility Robotics, Inc. - Ordinary Shares",NASDAQ,13.97,13.3,0.67,5.03759,2027-01-01T14:48:57.072934+00:00,No
-ERO,Ero Copper Corp. Common Shares,NYSE,20.19,19.23,0.960001,4.9922,2027-01-01T14:48:57.072934+00:00,Yes
-SCCO,Southern Copper Corporation Common Stock,NYSE,145.92,139.6,6.31999,4.52722,2027-01-01T14:48:57.072934+00:00,Yes
-SYM,Symbotic Inc. - Class A Common Stock,NASDAQ,30.72,32.13,-1.41,-4.38843,2027-01-01T14:48:57.072934+00:00,Yes
-TECK,Teck Resources Ltd Ordinary Shares,NYSE,50.43,48.33,2.1,4.34512,2027-01-01T14:48:57.072934+00:00,Yes
-KODK,Eastman Kodak Company Common New,NYSE,10.4,10.87,-0.47,-4.32383,2027-01-01T14:48:57.072934+00:00,Yes
-MUX,McEwen Inc. Common Stock,NYSE,10.34,9.92,0.42,4.23387,2027-01-01T14:48:57.072934+00:00,Yes
-IONQ,"IonQ, Inc. Common Stock",NYSE,32.49,33.92,-1.43,-4.21579,2027-01-01T14:48:57.072934+00:00,Yes
-UAL,"United Airlines Holdings, Inc. - Common Stock",NASDAQ,105.31,109.94,-4.63,-4.21139,2027-01-01T14:48:57.072934+00:00,Yes
